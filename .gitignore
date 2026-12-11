@@ -1,0 +1,16 @@
+# Personal and machine-specific files: never commit these
+github-publish.txt
+xeno-canto-key.txt
+board-address.txt
+board-live.html
+weather.json
+listen-state.json
+common-names.json
+review-undo.json
+publish-state.json
+*-log.txt
+last-run.txt
+setup-result.txt
+sounds/
+*.db
+__pycache__/

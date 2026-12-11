@@ -1,0 +1,1207 @@
+{
+ "plates": {
+  "wren": {
+   "common": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "cm": 13,
+   "len": 781,
+   "beak": [
+    0.85,
+    0.21,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "OAAAADgAAAA8AAAAHgB+AB4B/+APA//wB5//AAf//gAH//4AB//+AAf//AAH//wAD//4AAP/+AAB//H/AP/f/wA///8AGf/cAB/7AA//8AAP/4AAP/8AAP9gAAD8AAAAcAAAAA=="
+   }
+  },
+  "chickadee": {
+   "common": "Carolina Chickadee",
+   "sci": "Poecile carolinensis",
+   "cm": 12.5,
+   "len": 829,
+   "beak": [
+    0.78,
+    0.05,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 37,
+    "b": "AAB+AQAA/8MAAf+DAAP/gwAD/wYAA/8GAAf/PAAH/7wAB//8AA//+AAf//4AH/+/AD//vwA//38Af/98AP//5AD//sAA//3AAf/9gAH//4AD//+AA///gAf//4APg/wADgH8ABwA+AA4APgAeAH4AHAB8ADgA/AAwAeAAMAPAAAAHwAAADwAAAA8AAAAeAAAADAAAA=="
+   }
+  },
+  "robin": {
+   "common": "American Robin",
+   "sci": "Turdus migratorius",
+   "cm": 25,
+   "len": 513,
+   "beak": [
+    0.04,
+    0.09,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "D8AAAH/gAAB/8AAAD/AAAA/4AAAH/gAAB/+AAAf/wAAH/+AAB//wAAf/+AAH//wAA//+AAP//wAB///AAP//4AB///AAD+f8AAfAPnAf8A98/z+D////wCP/YAAHIAAA"
+   }
+  },
+  "titmouse": {
+   "common": "Tufted Titmouse",
+   "sci": "Baeolophus bicolor",
+   "cm": 16.5,
+   "len": 653,
+   "beak": [
+    0.2,
+    0.25,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 45,
+    "b": "cAAAAHAAAAAwAAAAIAAAAGgDAAB8B4AAPB8AAD5/AAA+/4AAeP+AAHv/wAB7/8AA+P/gAPhn4ACbH/AADz/wAA9/+AAPf/wABb/8AB+//gAO//4ABt//AAfP/wAHx/+AB+P/gAPh/8AHiP/AB47/wAeH/+AHofvgBvOB8AD3APgAfAB4APgAPAD4AB4A+AAfAPwADwA3AA8APwAHAD4AAAAfAAAAGwAAABgAAAAMAAAADAAA"
+   }
+  },
+  "cardinal": {
+   "common": "Northern Cardinal",
+   "sci": "Cardinalis cardinalis",
+   "cm": 22,
+   "len": 530,
+   "beak": [
+    0.06,
+    0.28,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 22,
+    "b": "AYAAAAeAAAAPgAAAH4AAAB/AAAA/4AAAf/gAAB/+AAAf/4AAH//AAA//8AAP//gAB//8AAf//AAD//+AAf//wEB/v/jwf3v+///+/z//vn945gA+MAAAAA=="
+   }
+  },
+  "dove": {
+   "common": "Mourning Dove",
+   "sci": "Zenaida macroura",
+   "cm": 30,
+   "len": 489,
+   "beak": [
+    0.9,
+    0.15,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAAB8AAAAfAAAAP4AAAP/AAAf+wAAf/wAAf/8AAP//AAH//wAD//4AB//+AH///gB///wAP//4AP//8AH4X4Bvwf/47wf///APmHfADAAB4AAAAO"
+   }
+  },
+  "goldfinch": {
+   "common": "American Goldfinch",
+   "sci": "Spinus tristis",
+   "cm": 12,
+   "len": 415,
+   "beak": [
+    0.206,
+    0.15,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "ADwAAAD+AAAB/wAAA/8AAAP/gAAA/8AAAH/AAAD/8AAA//AAAP/4DwD/+B4Af/w4AH/+8AA//8AAP/8AAB//AAAH/4AAB//AAA/PwAAeQeAA/gHwAfgA+APIAHwPAAAgHAAAADgAAAA="
+   }
+  },
+  "downy": {
+   "common": "Downy Woodpecker",
+   "sci": "Dryobates pubescens",
+   "cm": 16,
+   "len": 707,
+   "trunk": false,
+   "beak": [
+    0.59,
+    0.1,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 53,
+    "b": "AAAAAP/4AAD//AAA//wAAP/8IAD//DwA//wf4H/8D/x//Af+f/wH/3/8A/9//AP/f/wD/3/8B/9//A//f/wf/n/8P/x//H/8f/7//H/+//x////8f////D////x////8f////H////h////4f///+D////A////wP///4D///+A////gP///wD///8A///+AP///gD///wA///4AP//+AD///AA///wAP//sAD//4AA//8AAP//AAD//wAA//4AAP/+AAD//gAA//4AAP/8AAD//AAA="
+   }
+  },
+  "nuthatch": {
+   "common": "White-breasted Nuthatch",
+   "sci": "Sitta carolinensis",
+   "cm": 14,
+   "len": 372,
+   "trunk": true,
+   "beak": [
+    0.79,
+    0.42,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "fgAAAH8AAAB/AAAAP4AAAD+AAAAfwAAAH/4gAB///gAf///AB///gAf//gAD//wAA//4AAP/8AAB//AAAf/AAAD+AAAA/gAAAP4AAAB/AAA="
+   }
+  },
+  "bluejay": {
+   "common": "Blue Jay",
+   "sci": "Cyanocitta cristata",
+   "cm": 28,
+   "len": 474,
+   "beak": [
+    0.99,
+    0.17,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 31,
+    "b": "AAAPgAAAD+AAAA/4AAAH+AAAD/8AAB//AAA//gAAf/AAAP/wAAH/8AAD//AAB//wAB//4AAf/+AAf//gAH//zAD//5wA//94Af+OcAP/8eAD9/fgA/l/gAPgHwAHgD4AHwA4AB8AeAA+AGAAfADgAHgAwADwAAAA4AAAAA=="
+   }
+  },
+  "redbellied": {
+   "common": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "cm": 24,
+   "len": 516,
+   "trunk": true,
+   "beak": [
+    0.52,
+    0.23,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 64,
+    "b": "AAAB/wAIAf8AAAH/AAAB/wAAAf8AAAH/AEAB/wAAAf8AQAH/AAAB/wAAA/8AAAH/AAAB/wAAAf8AR4H/A/+B/wf+Af8P/AH/j/wB/x/4Af8P8AH/D/gB/w/+Af8P/wH/B/+B/wP/w/9D/+P/A//j/wP/9/8D//f/E////wH///8B////Af///4D///8A////AH///wA///8AP///AB///wAf//8AD///AA///wAH//8AA///AAH//wAA//8AIH//AAB//wAAP/8AAD//AAAf/wAAD/8AAA//AABH/wAAR/8AAAf/AAAH/wAAB/8AAAf/AAAH/wAAB/8AAAf/AAAH/w=="
+   }
+  },
+  "crow": {
+   "common": "American Crow",
+   "sci": "Corvus brachyrhynchos",
+   "cm": 45,
+   "len": 568,
+   "beak": [
+    0.94,
+    0.14,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAAHwAAAD/gAAB/+AAB//gAD/+AAD//AAB//wAB//4AB//+AB///AAf//wAP//4AH//4AH//8AD//8AA/x+AAPgPwAbwF/6/f////3///7Bhw5AA"
+   }
+  },
+  "fishcrow": {
+   "common": "Fish Crow",
+   "sci": "Corvus ossifragus",
+   "cm": 38,
+   "len": 557,
+   "flipped": true,
+   "beak": [
+    0.021,
+    0.08,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 31,
+    "b": "D4AAAH/AAAD/4AAAf/AAAA/4AAAH/AAAB/4AAAf/gAAH/8AAB//gAAf/+AAH//wAA//+AAH//wAB//+AAP//gAA//8AAH//gAA//+AAHZ/wAB2P8AA5h+AAcwP4f/uA+P//+Dj////4////+P////gD///4AAD/+AAAAPg=="
+   }
+  },
+  "housefinch": {
+   "common": "House Finch",
+   "sci": "Haemorhous mexicanus",
+   "cm": 14,
+   "len": 662,
+   "beak": [
+    0.12,
+    0.13,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "B+AAAAfwAQoP8AHOH/gB7wf8Af8D/gH/B/8A3wf/AP4H/4zgB//fwAP/zwAD//4AAf/+AAD//AAAf/gAAD/8AA/+/AAH4B4AB+APAB6AD4A4AAeA8AAAAMAAAAA="
+   }
+  },
+  "songsparrow": {
+   "common": "Song Sparrow",
+   "sci": "Melospiza melodia",
+   "cm": 15,
+   "len": 616,
+   "beak": [
+    0.22,
+    0.14,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 19,
+    "b": "APgAAAD8AAAB/gAAAP+AAAD/wAAA/+AAAP/wAAD/+AAAf/wA8H//APg//8B4H//4/o/yvP//x89//8///f///z3h//854A7/AYAAww=="
+   }
+  },
+  "housesparrow": {
+   "common": "House Sparrow",
+   "sci": "Passer domesticus",
+   "cm": 15.5,
+   "len": 672,
+   "beak": [
+    0.012,
+    0.123,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "D8AAAB/gAAB/8AAA//gAAP/4AAAf/AAAH/4AAB//AAAf/4AAH//AAB//wAAf/+AHH//wDg//8DwP//jwB///wAf//wAD//4AAf/+AAB//gAAP/8AAH//gAH/B8AD4APgD+AB8D8AAfg5AAD4IAAAAA=="
+   }
+  },
+  "mockingbird": {
+   "common": "Northern Mockingbird",
+   "sci": "Mimus polyglottos",
+   "cm": 25,
+   "len": 711,
+   "beak": [
+    0.015,
+    0.081,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "H4AAAH/AAAD/wAAAH+AAAA/wAAAP/AAAD/4AAA//AAAP/4AAD//AAA//4A8H/+AeB//wOAP/8PAB//vAAH//AAAffAAAG/4AADffAABvD4AAfgfAAf4D4APgAfAP4AD4D4AAfAgAADw="
+   }
+  },
+  "starling": {
+   "common": "European Starling",
+   "sci": "Sturnus vulgaris",
+   "cm": 21.5,
+   "len": 710,
+   "beak": [
+    0.021,
+    0.087,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "A+AAAA/4AAD//AAAf/wAAAf8AAAH/gAAA/8AAAf/gAAH/8AAB//gAAf/8AAD//gAA//8AAP//gAB//4DAf//DwD//zwAf//wAD//4AAf/8AAD//gAAP/8AAH9+AAD+HwAB/g8AB+QHgA+AA4AfwAAAG4AAABAAAA"
+   }
+  },
+  "catbird": {
+   "common": "Gray Catbird",
+   "sci": "Dumetella carolinensis",
+   "cm": 22,
+   "len": 700,
+   "beak": [
+    0.025,
+    0.23,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AAAAOAAAAHgAAADwBgAB4B+AA8D/wA+Af/AeAB/+fAAP//wDD//4Dg//8BwP//DwB//54Af//4AD/94AAf/4AAA/4AAAP4AAAH4AAAD+AAAD4AAAD+AAAB4AAAB4AAAA8AAAAA=="
+   }
+  },
+  "bluebird": {
+   "common": "Eastern Bluebird",
+   "sci": "Sialia sialis",
+   "cm": 18,
+   "len": 744,
+   "beak": [
+    0.851,
+    0.1,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAA/AAAA/4AAAP/wAAH/4AAD/4AAA/+AAAP/gAAH/4AAD/+AAA//gAAf/4AAP/+AAD//gAB//4AA//8AAf/+AgH//g4D//w8A//48Af/98AP//8AH8b8AB8P8AAcPzAAOfgwAHPgAADvgAAA3gAAAHgAAABwAAAA"
+   }
+  },
+  "redwinged": {
+   "common": "Red-winged Blackbird",
+   "sci": "Agelaius phoeniceus",
+   "cm": 22,
+   "len": 974,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "D8AAAB/gAAB/8AAA//AAAB/4AAAP/AAAD/4AAA//AAAf/4AAH//AAB//4AAP//ADD//wBw//+B4H//x8B//98AP//8AD//8AAf//AAB//wAAP/+AAB+/wAB/H8AA/wfgAfAD4AfwAfAH4AD4AYAA/AAAAHwAAAA8"
+   },
+   "beak": [
+    0.008,
+    0.118,
+    "L"
+   ]
+  },
+  "grackle": {
+   "common": "Common Grackle",
+   "sci": "Quiscalus quiscula",
+   "cm": 31,
+   "len": 705,
+   "beak": [
+    0.9,
+    0.065,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAAH4AAAD/gAAB/wAAAfwAAAf4AAAP+AAAH/wAAH/4AAD/+DAB//hgB//wYAf/88AP/+OAH//DgD//DgA//hwAfjf4Afgw8APgGOAHwA/gB4APAA8AngAOAP4AAAHmAAADgAAABwAAA="
+   }
+  },
+  "redtailed": {
+   "common": "Red-tailed Hawk",
+   "sci": "Buteo jamaicensis",
+   "cm": 56,
+   "len": 522,
+   "beak": [
+    0.389,
+    0.12,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "A+AAAAfwAAAP+AAAD/gAAA//AAAP/8AAD//wAB//+AAf//wAD//+Bwf//i4D//+4Af//8AD//+AAP//wAD//8AAf+fgAH+B4AD/gAAB/AAAA/gAAAfwAAA/gAAA/AAAA/AAAAA=="
+   }
+  },
+  "whitethroated": {
+   "common": "White-throated Sparrow",
+   "sci": "Zonotrichia albicollis",
+   "cm": 17,
+   "len": 599,
+   "beak": [
+    0.898,
+    0.163,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 19,
+    "b": "AAAD4AAAD/AAAH/4AAH/+AAH//AAD//wAD//8A///+D////n/B//3gAH//gAAf/gAAB/gAAAf4AAAHgAAAHwAAAH4AAADwAAAAwAAA=="
+   }
+  },
+  "rubykinglet": {
+   "common": "Ruby-crowned Kinglet",
+   "sci": "Corthylio calendula",
+   "cm": 10.8,
+   "len": 568,
+   "beak": [
+    0.011,
+    0.251,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AAAAAwAAAAMCAAADH+AABj/4AAz//gAY//8AOD//wHAf/+DgH//5wA///4AP//8AD///8Af//fgD//gwAP/wAAA/4AAAH4AAAD+AAAB8AAAA8AAAAeAAAAfgAAAOAAAADAAAAA=="
+   }
+  },
+  "goldenkinglet": {
+   "common": "Golden-crowned Kinglet",
+   "sci": "Regulus satrapa",
+   "cm": 10,
+   "len": 578,
+   "flipped": true,
+   "beak": [
+    0.985,
+    0.155,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AAAD8AAAD/gAAD/8AAD//wAB//wAB//4AA//+OAf//Dwf//weP//8B///+AP///gP///wD///4AMP/4AAA/4AAAH8AAAAfgAAAB+AAAAHwAAAAeAAAAH4AAAAOAAAAAg"
+   }
+  },
+  "yellowrumped": {
+   "common": "Yellow-rumped Warbler",
+   "sci": "Setophaga coronata",
+   "cm": 14,
+   "len": 673,
+   "beak": [
+    0.005,
+    0.142,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "D8AAAB/gAAA/8AAAf/AAAP/4AAA/+AAAH/wAAB/+AAAf/wAAH/+AAB//wAMf/8APH//gHh//8HgP//HgD///gAf//wAD//wAAf/8AAD//gAAP/8AAH7/AAH+H4AD5g/AD+AHwA/AA/AJAAH4AAAA+AAAAOA="
+   }
+  },
+  "junco": {
+   "common": "Dark-eyed Junco",
+   "sci": "Junco hyemalis",
+   "cm": 15.5,
+   "len": 625,
+   "beak": [
+    0.022,
+    0.14,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "D4AAAD/AAAA/4AAA//AAAP/wAAA//AAAH/4AAD//AAA//4AAP//AAD//4AA///AAH//4wB///cAP//+AB///AAf//wAB//+AAP//wAA//8AAH+PgAD8B8AH+AHgD/gA8D+AAHg/gAA8AAAAH"
+   }
+  },
+  "flicker": {
+   "common": "Northern Flicker",
+   "sci": "Colaptes auratus",
+   "cm": 31,
+   "len": 732,
+   "beak": [
+    0.853,
+    0.07,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAD8AAAB/+AAAf/wAAP/AAAD/gAAB/wAAA/8AAAf/AAAP/wAAH/8AAB//AAA//wAAP/8AgH//A4D//g8A//w8Af/4+AH/8+AB//+AA//eAAf8fgAH5+QAA+fAAAffgAAP/wAAD/AAAB/AAAA/gAAAPgAAABwAAAA"
+   }
+  },
+  "creeper": {
+   "common": "Brown Creeper",
+   "sci": "Certhia americana",
+   "cm": 13,
+   "len": 688,
+   "beak": [
+    0.26,
+    0.09,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 53,
+    "b": "AAAAAAAAP/AAAD/4AAA/+ACAP/wBgD/8AwA//AcAP/wfAD/+PwA//H+AP/5/wD/+/+Af/v/wP/z/+H/8//x////+f////n////9//n////9/////f////3//v/9//7//P/+//z//v/8//7/8H/8//h////4P///+D/9//gf/f/4H/n/8A/4//AP+P/wB/z/8Af8//AD/P/wAf3/8AH9//gA/v/4AB//+AAf//gAH//4AA//+AAP//gAB//4AAf/+AAD//AAA//wAAH/+AAB//AAAAAA="
+   }
+  },
+  "towhee": {
+   "common": "Eastern Towhee",
+   "sci": "Pipilo erythrophthalmus",
+   "cm": 20,
+   "len": 636,
+   "beak": [
+    0.868,
+    0.09,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAAPwAAAH+AAAD/wAAA/8AAAf+AAAP/AAAH/wAAD/+AAB//gAA//4AAf/8AAP//AAD//wAB//4AAf/8AAP//BwD//B4B//h4AfP48AfjH8APwZ8AH4H+AD8B/gA/A+gAfg/AAPw+QAD4eAAAAeAAAAPAAAADAAAA"
+   }
+  },
+  "winterwren": {
+   "common": "Winter Wren",
+   "sci": "Troglodytes hiemalis",
+   "cm": 10,
+   "len": 511,
+   "beak": [
+    0.869,
+    0.175,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "MAAAADAAAAB4APwAOAP/ADwP//A8f//4Pv//gD///4A///8AP///AD///wA///8AP///AH///gB///4A///8Bg///B4H//h4A//h8AH/x8AA//8AAMB8AADA+AAAQ/gAAG/4AAB+AAAA+AAAA/gAAAfwAAACIAAA"
+   }
+  },
+  "cowbird": {
+   "common": "Brown-headed Cowbird",
+   "sci": "Molothrus ater",
+   "cm": 19,
+   "len": 694,
+   "beak": [
+    0.015,
+    0.153,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "D4AAAB/AAAA/4AAAf/AAAP/4AAA/+AAAH/wAAB/+AAAf/wAAH/+AAB//wAIf/8APH//gHh//8HgP//HwD///wAf//wAD//wAAf/8AAD//gAAP/8AAH//gAH+P4AD5A/AD+ADwA/AA/ALAAH4AAAA/AAAAMA="
+   }
+  },
+  "waxwing": {
+   "common": "Cedar Waxwing",
+   "sci": "Bombycilla cedrorum",
+   "cm": 17,
+   "len": 708,
+   "beak": [
+    0.61,
+    0.21,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAAADgAAAAwAAAAMAA8ADwAfwB8AD/AfAB/x2AAf4fgAP8H4AH+B/AD/xPwA/8X4Af/HgAP/hwAD/4YAB/+OAA//nAAP/zAAD/5wAB/9wAA//4AAP/8AAH/eAAA8+gAAeHAAAHDgAADj4AAAw4AAAEcAAAAGAAAA"
+   }
+  },
+  "pileated": {
+   "common": "Pileated Woodpecker",
+   "sci": "Dryocopus pileatus",
+   "cm": 45,
+   "len": 737,
+   "beak": [
+    0.42,
+    0.1,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 39,
+    "b": "AAAf/gAAH/4AAB/+Bzwf/x/4H/9/8B///+Af/3/AH/8/8B//D/wf/wf+H/8D/x//Af+f/wP/n/8D/5//A////wH///8B////Af///wH///4A/9/+AP/f/gD/3/4Af5//AH+f/wA/v/4AP7//AB+//wAf//8AD///AAf//wAH//8ABv/+AAD//gAAf/4AAH//AAA//wAAP/8AAD/+"
+   }
+  },
+  "rbnuthatch": {
+   "common": "Red-breasted Nuthatch",
+   "sci": "Sitta canadensis",
+   "cm": 11,
+   "len": 761,
+   "beak": [
+    0.97,
+    0.93,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 45,
+    "b": "/+AAAP/gAAD/w8AA/8PAAP/D4AD/weAA/8HwAP/A8AD/wfgA/8H4AP/B+AD/wfwAf8H8AH/B/gB/w/8Af+f/AH/3/wD///+Af+//gH///4B////Af+//wH/v/8B/7//gf+//4H/v/+B/7//gf+//8H////B////4f///+H/7//x/8//8f/n//n/4//5/4D/+f+AH/n/gAP5/4AAef+AAHn/gAAZ/8AAHf/AAA3/wAAAAAAAA"
+   }
+  },
+  "swampsparrow": {
+   "common": "Swamp Sparrow",
+   "sci": "Melospiza georgiana",
+   "cm": 14,
+   "len": 685,
+   "beak": [
+    0.02,
+    0.25,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 38,
+    "b": "AAAAAAAwAAAAMAAAADAAAAAwAAAAMAAAHzAAAD+wAAB/8AAA//AAAH/4AAA//gIAP/+CAD//wgA//+YAH//2AB///gAP///gD////gf//P8B/8gHAH+YAAB2fAAAfnwAAHx+AAB4/AAAePgAAHj4AAB58AAAcfAAADHwAAA78AAAOfAAADnwAAA5wAAAOYAAADkAAAAAAAA="
+   }
+  },
+  "phoebe": {
+   "common": "Eastern Phoebe",
+   "sci": "Sayornis phoebe",
+   "cm": 16.5,
+   "len": 541,
+   "beak": [
+    0.95,
+    0.13,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAAH4AAAB/AAAA/8AAAf/gAAH/gAAD/wAAB/8AAAf/AAAP/wAAH/8AAB//AAA//wAAf/4AAH/8AAD//AAA//gAAP/gAAH/wAAD/8AAA+RgAAfH/+Bf///n/yYwDz4AAAB+AAAAfAAAA="
+   }
+  },
+  "housewren": {
+   "common": "House Wren",
+   "sci": "Troglodytes aedon",
+   "cm": 12,
+   "len": 536,
+   "beak": [
+    0.21,
+    0.32,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAADAAAAAwAAAAcAAAAHAAAABwAAfg4AA//OAAH//gAAf/8AAD//AAA//wAAH/4AAB/+IAAP/TAE4/nwr/HZ8Pf///z////////eYTbbnAAMmAAA"
+   }
+  },
+  "baldeagle": {
+   "common": "Bald Eagle",
+   "sci": "Haliaeetus leucocephalus",
+   "cm": 80,
+   "len": 490,
+   "beak": [
+    0.012,
+    0.085,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 48,
+    "b": "D8AAAB/gAAB/8AAA//AAAP/4AAD//AAAh/8AAAP/wAAD//gAA//+AAP//4AH///AD///4A///+AP///wD///8A////gP///4B///+Af///wD///8A////AH///wA///8AD///gAf//4AD//8AA+//AAPP/4AB3/+AAf//wAH//8AB///AA/6fwAP+AAAD/gAAA/8AAAH/AAAD/wAAAf8AAAH+AAAB/gAAAf4AAAH/AAAB/wAAAP8AAAAAAAAAAAA"
+   }
+  },
+  "cooperhawk": {
+   "common": "Cooper's Hawk",
+   "sci": "Accipiter cooperii",
+   "cm": 42,
+   "aliases": [
+    "Coopers Hawk",
+    "Cooper’s Hawk"
+   ],
+   "len": 701,
+   "beak": [
+    0.16,
+    0.1,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "B8AAAAfgAAAH+AAAA/8AAAH/gAAB/+AAAf/wAAH/+AAA//gAAH/+AAA//wAAH/8AAB//gAAfx+AAH4Pwf/8A+P//8Dz///8Y////8AAB//4="
+   }
+  },
+  "purplefinch": {
+   "common": "Purple Finch",
+   "sci": "Haemorhous purpureus",
+   "cm": 15,
+   "len": 666,
+   "beak": [
+    0.14,
+    0.14,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "A+AAAAfwAAAP+AAAD/gAAAf8AAcD/gAPA/8AfgP/gfwD/4H4A//H8AP//+AB//8AAf/8AAD/+AAAP/gAAD/8AAD+/AAD/B4AD/APAD/AD4B/AAeA/AAAAPgAAAA="
+   }
+  },
+  "hermitthrush": {
+   "common": "Hermit Thrush",
+   "sci": "Catharus guttatus",
+   "cm": 17,
+   "len": 636,
+   "beak": [
+    0.62,
+    0.17,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AAAABwAAABcAB8AeAA/wHgAP8B4AH8H4AD/A8AB/wPAA/8DwAf/AwAP/w4AD/9sAB//eAA//vgAP/z4AH/5+AB//8AA8Y8AA+GeAAOGvgADBvAAAB/gAAAPwAAABwAAA"
+   }
+  },
+  "chippingsparrow": {
+   "common": "Chipping Sparrow",
+   "sci": "Spizella passerina",
+   "cm": 13,
+   "len": 577,
+   "beak": [
+    0.59,
+    0.21,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 36,
+    "b": "8AAAAPgAAAD4AAAA8AAAAD4eAAA+fwAAHv/AABz/4AAc/+AAHf8AAA3/AAAd/4AAD//AAA//4AAP//AAB//4AAf/+AAH//wAA//+AAP//gAD//8AAf//AAHP/4AB4//AAOcD4AB8APAAeAB4AHgAPAB4AA4AOAAHADgAAwA4AAAAPAAAADwAAAAcAAAAAAAA"
+   }
+  },
+  "capemay": {
+   "common": "Cape May Warbler",
+   "sci": "Setophaga tigrina",
+   "cm": 13,
+   "len": 703,
+   "beak": [
+    0.1,
+    0.12,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "A/AAAAf4AAAf+AAAB/wADAP+AA8D/wBHA/8BXwP/gf8D/8LyA//f8AP//+AB//7gAf/+gAB//AAAP/wADT/8AAf+fgAH/B4AB/gPgB/AB8A9wAfA8QAAAOAAAAA="
+   }
+  },
+  "bandw": {
+   "common": "Black-and-white Warbler",
+   "sci": "Mniotilta varia",
+   "cm": 13,
+   "len": 682,
+   "beak": [
+    0.008,
+    0.109,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "D8AAAB/gAAD/8AAAP/gAAB/8AAAP/gAAD/8AAA//gAAP/8AAD//gDw//4B4P//A4B//48Af/+8AD//8AAP/+AAB//wAAH/8AAD8PwAB+A+AB9gHwA+AA+APgAHgDwAAA"
+   }
+  },
+  "redstart": {
+   "common": "American Redstart",
+   "sci": "Setophaga ruticilla",
+   "cm": 13,
+   "len": 610,
+   "beak": [
+    0.5,
+    0.09,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "AH4AAAB/gHAA/wD4APwB+AD/A/wA/4f8Af/v/gD///wA///+AP///gB///4DP/z82//+HPnHNxD///t4f//b4P3///8dv///DB8ecAAJhgA="
+   }
+  },
+  "yellowthroat": {
+   "common": "Common Yellowthroat",
+   "sci": "Geothlypis trichas",
+   "cm": 12.5,
+   "len": 720,
+   "beak": [
+    0.86,
+    0.09,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "AAAfgAAAP8AAAH/wAAH/wAAD/4AAD/+AAD//gAB//4AB//+AD///AP///gD9//wAAB/7AAAP/4cABj8/AAZ//w5j//8P43/+D/f//w/n//wH9//4B///+Af///AH///gA///4AP//gAA//8AAf/4AA=="
+   }
+  },
+  "rustyblackbird": {
+   "common": "Rusty Blackbird",
+   "sci": "Euphagus carolinus",
+   "cm": 23,
+   "len": 706,
+   "beak": [
+    0.414,
+    0.11,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "H4AAAD/AAAB/+AAAf/gAAH/AAAD/wAAA/+AAAP/4AAD//AAA//4AAP//AAD//wAK//+AHv//wDx//+B4f//x4D//94A///4AH//4AA///AAD//4AAf//AAD8/wAD/B+AB8wPwB/AB+AfgAPwHgAB+AIAAPwAAAB4"
+   }
+  },
+  "canadagoose": {
+   "common": "Canada Goose",
+   "sci": "Branta canadensis",
+   "cm": 90,
+   "len": 881,
+   "beak": [
+    0.135,
+    0.09,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "A+AAAAfgAAAP4AAAA/AAAADwAAAA8AAAAPAAAADwAAAB4AAAAeAAAAPgAAAD/AAAA//AAAP/8AAD//gAA//+AAP//wAD///AAf//4AD///AMf//wBx/+cAOP93sP////P////z////5////+f/////////wP///g"
+   }
+  },
+  "mallard": {
+   "common": "Mallard",
+   "sci": "Anas platyrhynchos",
+   "cm": 58,
+   "len": 635,
+   "beak": [
+    0.86,
+    0.18,
+    "R"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 22,
+    "b": "AAAPgAAAH4AAAB/AAAAf8AAAHjAAA/8AAD//AAD//4AP//+AH///gA///4Af//8AD//+AAP//AAAf/AAyIMAAP/7AAD////g/////3////8/////A///8A=="
+   }
+  },
+  "greatblueheron": {
+   "common": "Great Blue Heron",
+   "sci": "Ardea herodias",
+   "cm": 117,
+   "len": 588,
+   "beak": [
+    0.15,
+    0.14,
+    "L"
+   ],
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AHgAAAH/gAAH/4AABh+AAAB/8AAAf/4AAH//AAB//4AAP//gAB//8AAf//AAD/9gAAP8AAAAvAAAAf+ABf///B////8Z////P////n////4////8"
+   }
+  },
+  "redshouldered": {
+   "common": "Red-shouldered Hawk",
+   "sci": "Buteo lineatus",
+   "cm": 43,
+   "beak": [
+    0.987,
+    0.093,
+    "R"
+   ],
+   "len": 863,
+   "mask": {
+    "c": 32,
+    "r": 49,
+    "b": "AAAH+AAAD/4AAA/+AAAf/wAAP/8AAD//AAA/+AAAf/AAAP/4AAH/+AAB//gAA//4AAf/+AAP//gAH//8AD///AB///wAf//4AP//+AD///gB///wAf//8AP//+AD///gA///wAf//8AH//+AD///AA///gAP//4AH//8AB///AAf//wAH//4AB//+AA///gAP//4AH//8AD/9/gA/+f4AP/AewD/g//gPwf/4D4H/4B+B3+AfgAcAHwADAD8AAAAeAAAAA=="
+   }
+  },
+  "hairy": {
+   "common": "Hairy Woodpecker",
+   "sci": "Leuconotopicus villosus",
+   "cm": 23,
+   "trunk": false,
+   "len": 691,
+   "mask": {
+    "c": 32,
+    "r": 64,
+    "b": "AAAAAP/wAAD/8AAA//AAAP/wAAD/+AAAf/hwAH/4OAB/+BwAf/gf4H/4D/h//A/8f/wP/j/8D/8//A//P/wP/z/8D/8//j//P/5//x////4f///8H////B////4f///+H////g////4P///+D////g////4P///+D////g////4P///+D////Af///wH///8B////Af///wD///4A///+AP///gD///wA///8AP//+AB///gAf//wAH//8AB///AAf//gAH//4AB//+AAf//AAD//wAA//8AAP/+AAD//gAA//4AAP/+AAD//AAAf/4AAH/+AAB//gAAf/4AAH/+AA=="
+   },
+   "beak": [
+    0.561,
+    0.093,
+    "L"
+   ]
+  },
+  "siskin": {
+   "common": "Pine Siskin",
+   "sci": "Spinus pinus",
+   "cm": 12.5,
+   "beak": [
+    0.831,
+    0.14,
+    "R"
+   ],
+   "len": 881,
+   "mask": {
+    "c": 32,
+    "r": 31,
+    "b": "AAA+AAAAfwAAAH+AAAD/wAAA/+AAAf+AAAH/gAAD/4AAB/+AAA//gAAP/4AAH/+AAB//gAA//4AAf/+AAH//AAD//zwB//5+Af///wH/+/8D/+f/B//P/g////4fv//4PH/z8Hj/4fDw/8Bg4P/AAAB/gAAAfgAAABgAAA=="
+   }
+  },
+  "orangecrowned": {
+   "common": "Orange-crowned Warbler",
+   "sci": "Leiothlypis celata",
+   "cm": 12.5,
+   "aliases": [
+    "Orange crowned Warbler"
+   ],
+   "beak": [
+    0.023,
+    0.1,
+    "L"
+   ],
+   "len": 870,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "D+AAAB/wAAD/+AAAP/wAAA/+AAAP/4AAD//AAA//4AAP//AAD//4AAf//AAH//4AI///ADP//8Dx///g+P//+H+///wPj8APD/zAAwn5gAAD/cAAAH/gAAA/4AAAJ+AAAABwAAAAMAA="
+   }
+  },
+  "raven": {
+   "common": "Common Raven",
+   "sci": "Corvus corax",
+   "cm": 62,
+   "beak": [
+    0.995,
+    0.15,
+    "R"
+   ],
+   "len": 899,
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "AAAD4AAAD/wAAB/+AAA//wAA//8AAf/wAAf/8AAP//AAH//wAH//4AD//+AB///gA///wAf//4AH//8AB//+AA///AAf//gAP//4AH//8AD//+AY39/gPj+H+/x/A//wfgf/gHwf/4AAP/AAAH+gAAAyAAA="
+   }
+  },
+  "barredowl": {
+   "common": "Barred Owl",
+   "sci": "Strix varia",
+   "cm": 50,
+   "len": 739,
+   "mask": {
+    "c": 32,
+    "r": 31,
+    "b": "AAfwAAAP+AAAH/gAAD/4AAA/+AAAf/gAAH/4AAD/+AAB//gAA//4AAP/+AAD//gAA//4AAP/+AcD//gPA//5PAf/8/gH/+PgB//ngAf//wAH//4AB///AAf/xwAf/wAAH/wAAB/8AAAP+AAAP/gAAH/wAAD58AAAwAAAAA=="
+   }
+  },
+  "treesparrow": {
+   "common": "American Tree Sparrow",
+   "sci": "Spizelloides arborea",
+   "cm": 16,
+   "len": 666,
+   "mask": {
+    "c": 32,
+    "r": 18,
+    "b": "AAAPgAAAH8AAAD/gAAD/4AAB/8AAB//AAB//wEA//4Dk//+Axf//AO///wD/f/wA/gf4AP8LOYA/////fNv//3gxhAAYMAAA"
+   },
+   "beak": [
+    0.839,
+    0.15,
+    "R"
+   ]
+  },
+  "boattailed": {
+   "common": "Boat-tailed Grackle",
+   "sci": "Quiscalus major",
+   "cm": 42,
+   "beak": [
+    0.009,
+    0.058,
+    "L"
+   ],
+   "len": 854,
+   "mask": {
+    "c": 32,
+    "r": 47,
+    "b": "B/AAAH/4AAD/+AAAP/wAAAf+AAAD/gAAAf8AAAP/gAAD/8AAA//gAAP/8AAD//gAA//8AAH//AAB//4AAf//AAT//4AG//+AD3//wBu//8Azn//gA8//4Af//+AE///wDPj/+Ax47/gMOG/8DBjH9AwMw/AIPYP4CD+B/Bg/gfwQLwH+EC+B/hB/wP8Af8D/AHnA/wBZwP8AWcD/AFjAfwAY4H4AGGB+ABhgfgAYYHwACHA8AAgwCAAAMAA="
+   }
+  },
+  "whitecrowned": {
+   "common": "White-crowned Sparrow",
+   "sci": "Zonotrichia leucophrys",
+   "cm": 18,
+   "len": 813,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAAAfAAAAf4AAAP/AAAP/wAAP/4AAP/8AAP//AAH//wAH//8B////H////j+D//wAAP/4AAA/9gAAD9+AAAb8AAAH+AAAD/gAAB8AAAB7AAAAcgA"
+   },
+   "beak": [
+    0.993,
+    0.164,
+    "R"
+   ]
+  },
+  "rockpigeon": {
+   "common": "Rock Pigeon",
+   "sci": "Columba livia",
+   "cm": 32,
+   "beak": [
+    0.994,
+    0.201,
+    "R"
+   ],
+   "len": 872,
+   "mask": {
+    "c": 32,
+    "r": 22,
+    "b": "AAAAPgAAAH4AAAB+AAAA/wAAB/0AAD/8AAD//AAB//wAB//8AA///AAf//wAP//8A///+AP///gB///wA///wA/h/wA+AB4A+AD/4OAA/+AAAP/gAAD/4A=="
+   }
+  },
+  "barnswallow": {
+   "common": "Barn Swallow",
+   "sci": "Hirundo rustica",
+   "cm": 17,
+   "beak": [
+    0.98,
+    0.092,
+    "R"
+   ],
+   "len": 934,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AAAAfAAAAP4AAAD/AAAB/AAAA/wAAAf8AAAP/AAAH/wAAH/8AAD/+AAB//gAAf/wAAP/4AAP/8AAP/8HAP//3gP/+fgH/wvgAfwfwAPwPgAewP4Ac4PAAM4PAAA4HAAAYDgAAA=="
+   }
+  },
+  "kingfisher": {
+   "common": "Belted Kingfisher",
+   "sci": "Megaceryle alcyon",
+   "cm": 33,
+   "beak": [
+    1.011,
+    0.311,
+    "R"
+   ],
+   "len": 919,
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "AAAMAAAAngAAAf8AAAD/gAAB/4AAAf/AAAH/8AAD//4AA///AAH/wAAD/wAAD/+AAB//gAA//4AAf/8AAP//AAD//gAB//5AA//8wAP/+OAH/+HAD//v4B/+/mA/8/gAeAfwAPAPgADAHoAAAAwAAA=="
+   }
+  },
+  "turkeyvulture": {
+   "common": "Turkey Vulture",
+   "sci": "Cathartes aura",
+   "cm": 66,
+   "beak": [
+    0.011,
+    0.147,
+    "L"
+   ],
+   "len": 898,
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "PAAAAHwAAAD/AAAA/4AAAD/gAAA//AAAH/8AAB//gAAf/+AAD//wAA//+AAP//gAB//8AAP//gAB//8AAP//AAB//4AAf//AAH3/4AA4f+AAcAPwH/gB+B////wf////H////x////8f////D////g=="
+   }
+  },
+  "oriole": {
+   "common": "Baltimore Oriole",
+   "sci": "Icterus galbula",
+   "cm": 22,
+   "beak": [
+    0.006,
+    0.127,
+    "L"
+   ],
+   "len": 879,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "H4AAAD/AAAD/4AAAH/gAAA/+AAAP/wAAD//AAA//4AAP//AAB//8AAf//gAD//8AAf//gAB//8AAH//wYB+Q+PD/eD4f//4PfuYMBzAAAAA="
+   }
+  },
+  "indigobunting": {
+   "common": "Indigo Bunting",
+   "sci": "Passerina cyanea",
+   "cm": 14,
+   "beak": [
+    0.952,
+    0.096,
+    "R"
+   ],
+   "len": 907,
+   "mask": {
+    "c": 32,
+    "r": 37,
+    "b": "AAAH8AAAB/gAAA/8AAAP/gAAH/wAAB/4AAA/+AAAf/gAAP/4AAH/+AAB//gAA//4AAf/+AAP//gAD//4AB//+AA///AAf//wAH//4AD//+AA///AAf//BwP//j4H//v4B/+f4Afhj4APgP4AHgD7gBwD8QA4D/AAcD+gAOB8AADB8AAAB8AAAA+AAAAeAAAAHAAAAA=="
+   }
+  },
+  "woodthrush": {
+   "common": "Wood Thrush",
+   "sci": "Hylocichla mustelina",
+   "cm": 20,
+   "beak": [
+    0.939,
+    0.067,
+    "R"
+   ],
+   "len": 945,
+   "mask": {
+    "c": 32,
+    "r": 33,
+    "b": "AAAPwAAAH/AAAD/8AAA/+AAAf+AAAP/gAAH/4AAD/+AAB//gAA//4AAP/+AAP//gAD//4AB//+AA///gAP//wAH//8AB//+DA///Dwf//h4P//h4D+f88A+GD+AfAwfAPAMPgPgBH4DwAb0A4AHwAAAB8AAAA+AAAA/AAAAfQAAAPAAA"
+   }
+  },
+  "killdeer": {
+   "common": "Killdeer",
+   "sci": "Charadrius vociferus",
+   "cm": 27,
+   "beak": [
+    0.005,
+    0.161,
+    "L"
+   ],
+   "len": 817,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "HwAAAD+AAAB/gAAA/8AAAB/8AAAP/4AAD//AAA//8AAP//4AD///8Af///gD////Af/8HwD/4AAAHgAAAA4AAAAOAAAADgAAAA4AAAAOAAAGD8gA////wH///wAf//gA"
+   }
+  },
+  "screechowl": {
+   "common": "Eastern Screech-Owl",
+   "sci": "Megascops asio",
+   "cm": 21,
+   "len": 601,
+   "mask": {
+    "c": 32,
+    "r": 53,
+    "b": "AAMAwAADgMAAA+HgAAPh4AAD/+AAB//gAA//4AAf/+AAP//wAH//8AB///AAf//wAP//+AD///gA///gAf//4AP///AH///wB///8A////AP///wD///8A////AP///wD///4B///+Af///gH///4B///8A///+AP///AD///wA///4GP//+Dz///B8///x/P////x////8f///+H/3/+B///+Af//+AH//+AJ//+ADf/+AA//+AAP//AAD/8wAA/8EAAP8AAAD8AAAA8AAAAFAAAAA="
+   }
+  },
+  "scarlettanager": {
+   "common": "Scarlet Tanager",
+   "sci": "Piranga olivacea",
+   "cm": 18,
+   "beak": [
+    0.039,
+    0.157,
+    "L"
+   ],
+   "len": 860,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "D8AAAB/AAAB/4AAAf/AAAB/4AAAP/gAAD/8AAA//wAAP/+AAD//4AAf//AAH//4AA///gAH//4AA///gAD//+GAfnP74//4/H///j3zjBgAwAAAA"
+   }
+  },
+  "brownthrasher": {
+   "common": "Brown Thrasher",
+   "sci": "Toxostoma rufum",
+   "cm": 29,
+   "beak": [
+    0.961,
+    0.102,
+    "R"
+   ],
+   "len": 949,
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "AAAH4AAAD/gAAA/+AAAf8AAAP+AAAH/gAAH/4AAD/+AAB//gAA//4AAf/+AAH//AAD//wAB//4MAf/+HAP/+DgD//DgB//BwA+Mf4AeBB4APAY8AHgCfADwA+AB4AfAA8APgAOAH4AAADwAAABwAAA=="
+   }
+  },
+  "tundraswan": {
+   "common": "Tundra Swan",
+   "sci": "Cygnus columbianus",
+   "cm": 132,
+   "beak": [
+    0.902,
+    0.115,
+    "R"
+   ],
+   "len": 728,
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "AAAB4AAAA/AAAAP4AAAD+AAAA4AAAAeAAAAHgAAAB4AAAAOAAAADwAAB+8AAD//gAD//4AD//+AB///AA///wAf//4AH//8AD//8AAh/8AAAB8AAOCHAVD/7zzw/////P////z////8/////P////z////8="
+   }
+  },
+  "peregrine": {
+   "common": "Peregrine Falcon",
+   "sci": "Falco peregrinus",
+   "cm": 43,
+   "len": 966,
+   "mask": {
+    "c": 32,
+    "r": 35,
+    "b": "AAAA/AAAA/4AAAf/AAAP/wAAP/8AAH/8AAD/+AAD//gAB//4AA//+AAf//gAP//4AD//+AB///AAf//gAP//4AH//8AB//+AA//+AAP//AAH//wAD//4AB//+AA///AAf//6AH/n/wD/wf+AX4H/gB8B/4A+AP8AfAH/gHgB/4AAAf+AAAH/wAAA/8A="
+   },
+   "beak": [
+    0.99,
+    0.134,
+    "R"
+   ]
+  },
+  "snowgoose": {
+   "common": "Snow Goose",
+   "sci": "Anser caerulescens",
+   "cm": 71,
+   "beak": [
+    0.172,
+    0.114,
+    "L"
+   ],
+   "len": 657,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AeAAAAPwAAAH8AAAAPgAAAB4AAAAeAAAAP+AAAD/8AAA//wAAP//gAD//8AAf//gAH//8AA///gAD//4AAf/8AAB0AAAAMAAAADAADfNwDA////+H////x////8f////"
+   }
+  }
+ }
+}

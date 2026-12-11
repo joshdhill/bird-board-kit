@@ -1,0 +1,56 @@
+# Deploys the bird board to GitHub Pages, written by publish_to_github.py.
+# Unlike GitHub's built-in branch deploy, it waits its turn instead of
+# colliding with a deploy that is still running, and it retries when GitHub
+# Pages has a hiccup, so a passing glitch no longer ends in a failed run.
+name: Publish bird board
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+    steps:
+      - name: Check that Pages deploys from this workflow
+        id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null || echo unknown)
+          echo "Pages build type: $mode"
+          echo "build_type=$mode" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.mode.outputs.build_type == 'workflow'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.mode.outputs.build_type == 'workflow'
+        with:
+          path: .
+      - name: Deploy
+        id: try1
+        if: steps.mode.outputs.build_type == 'workflow'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait a minute before trying again
+        if: steps.try1.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second try)
+        id: try2
+        if: steps.try1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait a few minutes before the last try
+        if: steps.try1.outcome == 'failure' && steps.try2.outcome == 'failure'
+        run: sleep 240
+      - name: Deploy (last try)
+        if: steps.try1.outcome == 'failure' && steps.try2.outcome == 'failure'
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,5 @@
+# Species to keep off the bird board (false positives).
+# One name per line, common or scientific. Anything after # is a note.
+# Put a date after the name to drop it on that day only, e.g.
+#   Eurasian Collared-Dove  2027-04-02   # mic was indoors
+
