@@ -862,7 +862,7 @@ STYLE = r"""
   /* Weather corner: painted picture of the day's weather + temperature now, set off from the date by a rule */
   .wxdefs { position: absolute; width: 0; height: 0; overflow: hidden; }
   .mast-r { display: flex; align-items: flex-end; gap: calc(var(--u) * 1.1); min-width: 0; }
-  .wx { display: flex; align-items: center; gap: calc(var(--u) * .45); align-self: stretch;
+  .wx { color: inherit; text-decoration: none; display: flex; align-items: center; gap: calc(var(--u) * .45); align-self: stretch;
     padding-right: calc(var(--u) * 1.1); border-right: 1px solid var(--rule); }
   .wx[hidden] { display: none; }
   .wx svg { width: calc(var(--u) * 3.6); height: calc(var(--u) * 3.6); flex: none; overflow: visible; }
@@ -2404,9 +2404,8 @@ SCRIPT = r"""
     if (!W || !W.kind) { box.hidden = true; return; }
     $('wxuse').setAttribute('href', '#wx-' + W.kind);
     $('wxt').innerHTML = W.t + '<sup>\u00b0</sup>';
-    box.setAttribute('role', 'img');
-    box.setAttribute('aria-label', W.t + ' degrees, ' + W.word + ', high ' + W.hi + ', low ' + W.lo);
-    box.title = W.word + ' \u00b7 high ' + W.hi + '\u00b0, low ' + W.lo + '\u00b0';
+    box.setAttribute('aria-label', W.t + ' degrees, ' + W.word + ', high ' + W.hi + ', low ' + W.lo + '. Weather data by Open-Meteo.com');
+    box.title = W.word + ' \u00b7 high ' + W.hi + '\u00b0, low ' + W.lo + '\u00b0 \u00b7 Weather data by Open-Meteo.com (CC BY 4.0)';
     box.hidden = false;
   }
   weather(D.wx);
@@ -3425,7 +3424,7 @@ PAGE = """<!DOCTYPE html>
 __WX__
 <header class="masthead">
   <div><h1 id="h1t">Heard today</h1><p class="where" id="where"></p></div>
-  <div class="mast-r"><div class="wx" id="wx" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><use id="wxuse" href="#wx-sunny"/></svg><span class="wx-t" id="wxt"></span></div>
+  <div class="mast-r"><a class="wx" id="wx" hidden href="https://open-meteo.com/" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><use id="wxuse" href="#wx-sunny"/></svg><span class="wx-t" id="wxt"></span></a>
   <div class="when"><p id="date"></p><p class="count" id="count"></p></div></div>
 </header>
 <main class="stage" id="stage" aria-label="Birds heard today"></main>

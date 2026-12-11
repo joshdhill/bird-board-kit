@@ -9,6 +9,10 @@ set -euo pipefail
 KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 USER_NAME="$(id -un)"
 PY="$(command -v python3 || true)"
+if ! command -v sudo >/dev/null 2>&1; then
+  echo "This needs sudo (to install the start-at-boot service)." >&2
+  exit 1
+fi
 if [ -z "$PY" ]; then
   echo "Python 3 was not found. Install it:  sudo apt install python3" >&2
   exit 1
@@ -28,7 +32,7 @@ Wants=network-online.target
 [Service]
 User=$USER_NAME
 WorkingDirectory=$KIT
-ExecStart=$PY $KIT/serve_board.py
+ExecStart="$PY" "$KIT/serve_board.py"
 Restart=always
 RestartSec=5
 
@@ -44,7 +48,7 @@ Description=Bird board public copy on GitHub
 Type=oneshot
 User=$USER_NAME
 WorkingDirectory=$KIT
-ExecStart=$PY $KIT/publish_to_github.py
+ExecStart="$PY" "$KIT/publish_to_github.py"
 UNIT
   sudo tee /etc/systemd/system/bird-board-publish.timer >/dev/null <<UNIT
 [Unit]
