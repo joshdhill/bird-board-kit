@@ -158,13 +158,15 @@ def find_db(explicit, deep=True):
         os.path.normpath(os.path.join(here, "..", "Birdnet", "birdnet.db")),
         os.path.normpath(os.path.join(here, "..", "birdnet-go", "birdnet.db")),
         os.path.join(here, "birdnet-go", "birdnet.db"),
-        r"C:\birdnet-go\birdnet.db",
         os.path.join(os.path.expanduser("~"), "birdnet-go", "birdnet.db"),
         # Linux / Raspberry Pi installs
         os.path.join(os.path.expanduser("~"), "birdnet-go-app", "data", "birdnet.db"),
         os.path.join(os.path.expanduser("~"), "birdnet-go", "data", "birdnet.db"),
         "/opt/birdnet-go/data/birdnet.db",
     ]
+    if os.name == "nt":
+        candidates.append(r"C:\birdnet-go\birdnet.db")
+    candidates = list(dict.fromkeys(candidates))       # each place once
     downloads = os.path.join(os.path.expanduser("~"), "Downloads")
     candidates += sorted(
         glob.glob(os.path.join(downloads, "birdnet-go-windows-amd64-*",

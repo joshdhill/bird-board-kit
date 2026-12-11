@@ -403,6 +403,38 @@ WAITING = (b"<!DOCTYPE html><meta charset='utf-8'>"
            b"<p>The board is being built. This page will refresh by itself.</p>")
 
 
+
+def waiting_page():
+    """What a screen shows before the board can be built: say why, and how to fix it."""
+    import html as _html
+    if B is None:
+        msg = ("<p><b>The board's code didn't load.</b></p><p>%s</p>"
+               "<p>Check that every file from the download is in this folder.</p>" % _html.escape(B_ERROR or ""))
+    elif db_path() is None and not _db.get("path"):
+        try:
+            places = B.find_db(None, deep=False)[1]
+        except Exception:
+            places = []
+        items = "".join("<li>%s</li>" % _html.escape(p) for p in places[:12])
+        msg = ("<p><b>Waiting for BirdNET-Go.</b></p>"
+               "<p>The board can't find BirdNET-Go's bird list (a file called <code>birdnet.db</code>) yet.</p>"
+               "<ul style='text-align:left;line-height:1.5'>"
+               "<li>Is BirdNET-Go installed, and has it been running for a minute or two?</li>"
+               "<li>If BirdNET-Go keeps its files somewhere else, open <code>settings.ini</code> in this folder "
+               "and put that folder after <code>folder =</code> under <code>[birdnet]</code>.</li></ul>"
+               "<p>This page checks again every 20 seconds.</p>"
+               "<details style='font-size:14px;text-align:left'><summary>Places checked</summary><ul>%s</ul></details>"
+               % items)
+    else:
+        msg = "<p>The board is being built. This page will refresh by itself.</p>"
+    return (b"<!DOCTYPE html><meta charset='utf-8'>"
+            b"<meta name='viewport' content='width=device-width,initial-scale=1'>"
+            b"<meta http-equiv='refresh' content='20'><title>Birds heard today</title>"
+            b"<body style='margin:0;min-height:100vh;display:grid;place-content:center;padding:24px 16px;box-sizing:border-box;"
+            b"font:18px/1.45 system-ui,sans-serif;background:#faf8f2;color:#4a5054'>"
+            b"<div style='max-width:560px'>" + msg.encode("utf-8") + b"</div>")
+
+
 def lan_addresses():
     """Addresses other devices can use to reach this PC."""
     found = []
@@ -470,7 +502,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                     with open(BOARD, "rb") as f:
                         data = f.read()
                 except OSError:
-                    data = WAITING
+                    data = waiting_page()
             self._send(200, data, head=head)
         elif path == "/api/listen":
             self._send(200, json.dumps(listen_status()).encode("utf-8"), "application/json",
@@ -596,7 +628,9 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
 
 class Server(http.server.ThreadingHTTPServer):
-    allow_reuse_address = False      # on Windows this stops a second copy sharing the port
+    # Windows: off, so a second copy can't share the port. Linux/Mac: on, so a restart can
+    # take the port straight back (there it never lets two copies listen at once).
+    allow_reuse_address = os.name != "nt"
     daemon_threads = True
 
 
