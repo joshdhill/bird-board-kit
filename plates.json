@@ -1202,6 +1202,22 @@
     "r": 24,
     "b": "AeAAAAPwAAAH8AAAAPgAAAB4AAAAeAAAAP+AAAD/8AAA//wAAP//gAD//8AAf//gAH//8AA///gAD//4AAf/8AAB0AAAAMAAAADAADfNwDA////+H////x////8f////"
    }
+  },
+  "snowbunting": {
+   "common": "Snow Bunting",
+   "sci": "Plectrophenax nivalis",
+   "cm": 17,
+   "beak": [
+    0.991,
+    0.129,
+    "R"
+   ],
+   "len": 946,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAAA+AAAAfwAAAP+AAAD/wAAB/8AAA/8AAAf/AAAP/wAAH/+AAD//gAB//4AA//8AAf//AAP//wAD//8AB//+AA///AAf//wAP//4AH//4AD//8AB//8AB+AcAA+ADgA+AA9gPAAf+DAAP/gAAD/4AAA5wAAAAYA"
+   }
   }
  }
 }
