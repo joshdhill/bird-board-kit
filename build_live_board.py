@@ -862,7 +862,7 @@ STYLE = r"""
   /* Weather corner: painted picture of the day's weather + temperature now, set off from the date by a rule */
   .wxdefs { position: absolute; width: 0; height: 0; overflow: hidden; }
   .mast-r { display: flex; align-items: flex-end; gap: calc(var(--u) * 1.1); min-width: 0; }
-  .wx { color: inherit; text-decoration: none; display: flex; align-items: center; gap: calc(var(--u) * .45); align-self: stretch;
+  .wx { display: flex; align-items: center; gap: calc(var(--u) * .45); align-self: stretch;
     padding-right: calc(var(--u) * 1.1); border-right: 1px solid var(--rule); }
   .wx[hidden] { display: none; }
   .wx svg { width: calc(var(--u) * 3.6); height: calc(var(--u) * 3.6); flex: none; overflow: visible; }
@@ -1020,6 +1020,19 @@ STYLE = r"""
   .dot::before { content: ""; width: 7px; height: 7px; border-radius: 50%;
     background: var(--rule); transition: background .3s; }
   .dot.on::before { background: var(--mark); }
+  /* About and credits: a faint (i) at the end of the footer, and its small note */
+  .ibtn { flex: none; width: 22px; height: 22px; padding: 0; border: 0; background: none; display: grid; place-items: center;
+    color: var(--ink-soft); opacity: .35; cursor: pointer; touch-action: manipulation; transition: opacity .2s; }
+  .ibtn svg { display: block; width: 16px; height: 16px; }
+  .ibtn:hover, .ibtn:focus-visible, .ibtn[aria-expanded="true"] { opacity: .8; }
+  .credits { position: fixed; right: calc(var(--u) * 1.8); bottom: calc(52px + env(safe-area-inset-bottom)); z-index: 16;
+    width: min(300px, calc(100vw - var(--u) * 3.6)); background: var(--card); border: 1px solid var(--card-edge);
+    border-radius: 6px; padding: 9px 12px; box-shadow: 0 10px 28px rgba(35, 43, 49, .22);
+    font-size: 12.5px; line-height: 1.45; color: var(--ink-soft); display: none; }
+  .credits.open { display: block; }
+  .credits p { margin: 0; }
+  .credits p + p { margin-top: 3px; }
+  .credits a { color: inherit; }
   /* Music: the note button and Spotify's player panel */
   .foot-r { display: flex; justify-content: flex-end; align-items: center; gap: calc(var(--u) * .7); min-width: 0; }
   .mbtn { position: relative; flex: none; width: 32px; height: 32px; padding: 0; display: grid;
@@ -2404,8 +2417,8 @@ SCRIPT = r"""
     if (!W || !W.kind) { box.hidden = true; return; }
     $('wxuse').setAttribute('href', '#wx-' + W.kind);
     $('wxt').innerHTML = W.t + '<sup>\u00b0</sup>';
-    box.setAttribute('aria-label', W.t + ' degrees, ' + W.word + ', high ' + W.hi + ', low ' + W.lo + '. Weather data by Open-Meteo.com');
-    box.title = W.word + ' \u00b7 high ' + W.hi + '\u00b0, low ' + W.lo + '\u00b0 \u00b7 Weather data by Open-Meteo.com (CC BY 4.0)';
+    box.setAttribute('aria-label', W.t + ' degrees, ' + W.word + ', high ' + W.hi + ', low ' + W.lo);
+    box.title = W.word + ' \u00b7 high ' + W.hi + '\u00b0, low ' + W.lo + '\u00b0';
     box.hidden = false;
   }
   weather(D.wx);
@@ -2795,6 +2808,14 @@ SCRIPT = r"""
      The board server on the PC says whether BirdNET-Go is running, and a page it
      serves can switch it on or off (the button next to the clock). The public
      copy only shows it. */
+  (function () {
+    var ib = $('ibtn'), cr = $('credits');
+    if (!ib || !cr) { return; }
+    function setOpen(on) { cr.classList.toggle('open', on); cr.setAttribute('aria-hidden', on ? 'false' : 'true'); ib.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+    ib.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!cr.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (cr.classList.contains('open') && !cr.contains(e.target)) { setOpen(false); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); } });
+  })();
   var lbtn = $('lbtn'), lpanel = $('listen'), LISTEN = D.listen || null, listenWant = null, listenUntil = 0,
       listenErr = '', listenPoll = null;
   var CAN_SWITCH = API === '';
@@ -3424,7 +3445,7 @@ PAGE = """<!DOCTYPE html>
 __WX__
 <header class="masthead">
   <div><h1 id="h1t">Heard today</h1><p class="where" id="where"></p></div>
-  <div class="mast-r"><a class="wx" id="wx" hidden href="https://open-meteo.com/" target="_blank" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><use id="wxuse" href="#wx-sunny"/></svg><span class="wx-t" id="wxt"></span></a>
+  <div class="mast-r"><div class="wx" id="wx" hidden role="img"><svg viewBox="0 0 64 64" aria-hidden="true"><use id="wxuse" href="#wx-sunny"/></svg><span class="wx-t" id="wxt"></span></div>
   <div class="when"><p id="date"></p><p class="count" id="count"></p></div></div>
 </header>
 <main class="stage" id="stage" aria-label="Birds heard today"></main>
@@ -3433,8 +3454,14 @@ __WX__
   <div class="dots" id="dots"></div>
   <div class="foot-r"><button class="lbtn nv" id="nv" type="button" hidden title="A newer version of the board is ready. Tap to load it (the music stops; start it again after).">Update ready</button><button class="lbtn" id="lbtn" type="button" hidden aria-controls="listen" aria-expanded="false"><i aria-hidden="true"></i><span id="lbtn-t">Listening</span></button><p class="upd" id="upd"></p>
     <button class="mbtn vbtn" id="vbtn" type="button" aria-label="Read new birds aloud" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4z"/><path class="v-on" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 9.2a4 4 0 0 1 0 5.6M18.6 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="v-off" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg></button>
-    <button class="mbtn" id="mbtn" type="button" aria-label="Music" title="Music" aria-expanded="false" aria-controls="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg></button></div>
+    <button class="mbtn" id="mbtn" type="button" aria-label="Music" title="Music" aria-expanded="false" aria-controls="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg></button>
+    <button class="ibtn" id="ibtn" type="button" aria-label="About and credits" title="About and credits" aria-expanded="false" aria-controls="credits"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 9v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="6.3" r="1" fill="currentColor"/></svg></button></div>
 </footer>
+<section class="credits" id="credits" aria-label="About and credits" aria-hidden="true">
+  <p>Bird IDs: <a href="https://github.com/tphakala/birdnet-go" target="_blank" rel="noopener">BirdNET-Go</a> with the BirdNET model.</p>
+  <p>Weather data: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+  <p>Board and bird plates: <a href="https://github.com/joshdhill/bird-board-kit" target="_blank" rel="noopener">bird-board-kit</a>, MIT license.</p>
+</section>
 <section class="lpanel" id="listen" aria-label="Listening" aria-hidden="true">
   <h3><span id="l-title">Listening</span><button class="l-x" id="l-x" type="button" aria-label="Close">&times;</button></h3>
   <p id="l-body"></p>

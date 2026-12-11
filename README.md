@@ -143,8 +143,8 @@ A bird without a plate shows under "Heard but no plate yet". To add one, see the
 ## Credits and licenses
 
 - **This project's code** is MIT licensed (see `LICENSE`). It comes with no warranty.
-- **Bird plates** (`cutouts/`) were made for this project with the Muse AI image tool and are shared for use with it.
-- **Weather data** by [Open-Meteo.com](https://open-meteo.com/), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its free API is for non-commercial use.
+- **Bird plates** (`cutouts/`) are the project author's own work, shared under the same MIT license as the code.
+- **Weather data** by [Open-Meteo.com](https://open-meteo.com/), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its free API is for non-commercial use. The board credits it, with BirdNET-Go, behind the small ⓘ at the bottom right.
 - **[BirdNET-Go](https://github.com/tphakala/birdnet-go)** is a separate project with its own license (CC BY-NC-SA 4.0, non-commercial). This board doesn't include any of its code; it only reads BirdNET-Go's results on your own computer.
 - **Music** plays through Spotify's own embedded player.
 
