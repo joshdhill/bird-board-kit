@@ -360,16 +360,11 @@
    "common": "Red-tailed Hawk",
    "sci": "Buteo jamaicensis",
    "cm": 56,
-   "len": 522,
-   "beak": [
-    0.389,
-    0.12,
-    "R"
-   ],
+   "len": 820,
    "mask": {
     "c": 32,
-    "r": 25,
-    "b": "A+AAAAfwAAAP+AAAD/gAAA//AAAP/8AAD//wAB//+AAf//wAD//+Bwf//i4D//+4Af//8AD//+AAP//wAD//8AAf+fgAH+B4AD/gAAB/AAAA/gAAAfwAAA/gAAA/AAAA/AAAAA=="
+    "r": 41,
+    "b": "AAAD+AAAB/wAAA/+AAAf/wAAH/8AAD/9AAA/+AAAf/gAAP/4AAH/+AAH//gAD//8AB///AA///wAf//8AP//+AD///gB///4Af//8AP///AH///wB///4A///+AP///AD///gB///wAf//4EH//4PD//9/B////w//f/8P/n//D/h//wfh//8P4H/+D8B/+A+Af/AAAH+AAAB8AAAAcAAAAAAAA="
    }
   },
   "whitethroated": {
