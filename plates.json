@@ -1218,6 +1218,17 @@
     0.129,
     "R"
    ]
+  },
+  "greathornedowl": {
+   "common": "Great Horned Owl",
+   "sci": "Bubo virginianus",
+   "cm": 55,
+   "len": 776,
+   "mask": {
+    "c": 32,
+    "r": 38,
+    "b": "AABgwAAAcMAAAHnAAAB/wAAA/8AAAf/AAAH/wAAD/8AAA//AAAf/wAAH/8AAH//AAD//wAD//8AB///AA///wAP//8AH//+AD///gA///4AP//8AH///AB///gA///wAP//8AD//+AB///BH///h/v///+D////gf5//4H///+D///4AD//4AA//wAAP/AAAD+AAAA9AAAA="
+   }
   }
  }
 }
