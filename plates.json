@@ -1347,6 +1347,65 @@
     "r": 30,
     "b": "AAAfgAAAP+AAAD/gAAB/4AAA//AAAf/AAAP/wAAH/8AAD//AAB//wAA//8AAP/+AAH//gAB//4AA//8AAf//AAH//gAD//wAA//4AAP/8AEH/+AAD//fwB/3/8A/x//Af5//wP8f/8D/H/4APh/wAHwfgAAAGAAA"
    }
+  },
+  "ovenbird": {
+   "common": "Ovenbird",
+   "sci": "Seiurus aurocapilla",
+   "cm": 15,
+   "beak": [
+    0.006,
+    0.106,
+    "L"
+   ],
+   "len": 904,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "B+AAAB/wAAD/+AAA//wAAA//AAAH/4AAB//gAAf/8AAH//gAB//+AAf//wAD//+AA///gAH//8AB///gAP//8AB///gQH//4EB/+Pgf4YB8H/sAPB//8AAf//8AD///gAB//4AAB/+AAAABg"
+   }
+  },
+  "woodduck": {
+   "common": "Wood Duck",
+   "sci": "Aix sponsa",
+   "cm": 49,
+   "beak": [
+    0.005,
+    0.2,
+    "L"
+   ],
+   "len": 873,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "H4AAAD/AAAA/4AAAf+AAAP/gAADH8AAAD5AAAB+AAAA//AAAP/8AAD//wAA///AAP//4AD///gAf//+AD///wAf//8AB///gAH///wAf//8AHv//AP///gP//4AD//gAA/+AAAPwAAA="
+   }
+  },
+  "blackvulture": {
+   "common": "Black Vulture",
+   "sci": "Coragyps atratus",
+   "cm": 64,
+   "len": 816,
+   "mask": {
+    "c": 32,
+    "r": 36,
+    "b": "DwAAAD8AAAB/gAAA/8AAAP/AAACPwAAAD+AAAB/4AAAP/wAAD//AAAf/8AAH//wAB//+AAf//wAH//+AA///wAP//8AB///gAP//4AD///AAf//wAB//+AAP//gAD//8AAf//gAHj/4ABf/+AB///gB///4Af//8AH//AAB/+AAAf4AAAH4AAAB4AAAAQAAA"
+   }
+  },
+  "treeswallow": {
+   "common": "Tree Swallow",
+   "sci": "Tachycineta bicolor",
+   "cm": 14,
+   "beak": [
+    0.007,
+    0.126,
+    "L"
+   ],
+   "len": 873,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "H4AAAH/AAAD/wAAA/+AAAD/wAAA/+AAAH/4AAB//AAAf/4AAH//AAB//4AAP//AAD//8AAf//gAD//+AAP//4Af///gH///8A/8N/ACf/3wAC//+AAAP/gAAAB4="
+   }
   }
  }
 }
