@@ -1229,6 +1229,70 @@
     "r": 38,
     "b": "AABgwAAAcMAAAHnAAAB/wAAA/8AAAf/AAAH/wAAD/8AAA//AAAf/wAAH/8AAH//AAD//wAD//8AB///AA///wAP//8AH//+AD///gA///4AP//8AH///AB///gA///wAP//8AD//+AB///BH///h/v///+D////gf5//4H///+D///4AD//4AA//wAAP/AAAD+AAAA9AAAA="
    }
+  },
+  "sapsucker": {
+   "common": "Yellow-bellied Sapsucker",
+   "sci": "Sphyrapicus varius",
+   "cm": 21,
+   "beak": [
+    0.923,
+    0.078,
+    "R"
+   ],
+   "len": 928,
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "AAAPgAAAH+AAAB/8AAA/8AAAP8AAAH/AAAD/wAAD/8AAB//AAAf/wAAP/8AAH//AAD//wAB//4AAf/+AAP//AAH//wAB//4bA//6/wP///gH///4L///+C///4A///wA//8AAP/wAAD/gAAA+AAAAMAAAAA="
+   }
+  },
+  "fieldsparrow": {
+   "common": "Field Sparrow",
+   "sci": "Spizella pusilla",
+   "cm": 14,
+   "beak": [
+    0.976,
+    0.153,
+    "R"
+   ],
+   "len": 865,
+   "mask": {
+    "c": 32,
+    "r": 19,
+    "b": "AAAB+AAAA/wAAAf/AAAf/gAAf/gAAP/4AAH/+AAH//gAD//4AB//8AA///AAf//gAP//4AH//8AD//8C/8P8B/////8B///+AEBnAA=="
+   }
+  },
+  "redeyedvireo": {
+   "common": "Red-eyed Vireo",
+   "sci": "Vireo olivaceus",
+   "cm": 15,
+   "beak": [
+    0.923,
+    0.117,
+    "R"
+   ],
+   "len": 886,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AAAPwAAAP+AAAH/8AAB//AAB/+AAA//AAA//wAAf/8AAP//AAH//gAB//4AA//+AAf//AAH//gAD//wAB//4AA//4AAH5Hh/B4Yf+A8H/8Ae3/wAP/+AAH/wAADHgAAA"
+   }
+  },
+  "greatcrested": {
+   "common": "Great Crested Flycatcher",
+   "sci": "Myiarchus crinitus",
+   "cm": 20,
+   "beak": [
+    0.917,
+    0.154,
+    "R"
+   ],
+   "len": 969,
+   "mask": {
+    "c": 32,
+    "r": 34,
+    "b": "AAA8AAAAPwAAAD+AAAA/wAAAP/gAAH/8AAB/4AAA/8AAAf/AAAP/wAAH/8AAD//AAB//wAAf/8AAP//AAH//gAB//4AA//8AAf//AAH//gAB//wAA//wAQf/8AMH4j/4h8P/+I////jf///gH//8AB/9AAAfAAAAGAAAABgAAAAQAAAAAAAAAA=="
+   }
   }
  }
 }
