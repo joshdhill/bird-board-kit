@@ -1454,6 +1454,70 @@
     "r": 21,
     "b": "D8AAAD/gAAA/4AAAH/gAAA/+AAAP/4AAD//gAA//8AAn//wAN///ADv//+A////8P////j////4///8eB///8gH///8AAf//AAAP/wAAAH8AAAAH"
    }
+  },
+  "blueheadedvireo": {
+   "common": "Blue-headed Vireo",
+   "sci": "Vireo solitarius",
+   "cm": 14,
+   "beak": [
+    0.922,
+    0.105,
+    "R"
+   ],
+   "len": 848,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAAfwAAAP+AAAH/8AAH/+AAD/8AAB//AAA//wAA//4AAf/+AAH//gAD//4AB//8AA//+BAf//AwP//gcD//w/AfP//4P5//+H////j////T///4A///gAP/+AAB/4AAAfAAAACAAAAA="
+   }
+  },
+  "yellowwarbler": {
+   "common": "Yellow Warbler",
+   "sci": "Setophaga petechia",
+   "cm": 13,
+   "beak": [
+    0.451,
+    0.107,
+    "R"
+   ],
+   "len": 571,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAB+AAAA/wAAA/+AAAD/gAAA/4AAAf+AAAP/gAAH/4AAD/+AAB//gAA//4AAf/8AAH//BgD//gwB//g+A//g/wfn/+APh/+AHx/+AD//gAB/8AAA/8AAAPgAAAA="
+   }
+  },
+  "prairiewarbler": {
+   "common": "Prairie Warbler",
+   "sci": "Setophaga discolor",
+   "cm": 12,
+   "beak": [
+    0.925,
+    0.095,
+    "R"
+   ],
+   "len": 804,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "AAAP4AAAP/wAAH/8AAH/4AAD/+AAB//AAB//wAA//8AAf/+AAP//gAH//wAD//8AB//8AAf/+AYfzfB/PgQ//zwH/4A5//wAf/4AAD+AAAA="
+   }
+  },
+  "acadianflycatcher": {
+   "common": "Acadian Flycatcher",
+   "sci": "Empidonax virescens",
+   "cm": 15,
+   "beak": [
+    0.084,
+    0.105,
+    "L"
+   ],
+   "len": 837,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "A/AAAB/8AAA//AAAB/4AAAP/gAAB/8AAAf/gAAH/8AAB//gAAf/8AAD//AAAf/4AAD/+APAf/wD+B/+A//z/wP/9/+A////wP///8AD///4AD///AAAf/wAAAH8="
+   }
   }
  }
 }
