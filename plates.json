@@ -999,17 +999,17 @@
    "common": "Barn Swallow",
    "sci": "Hirundo rustica",
    "cm": 17,
-   "beak": [
-    0.98,
-    0.092,
-    "R"
-   ],
-   "len": 934,
+   "len": 869,
    "mask": {
     "c": 32,
-    "r": 25,
-    "b": "AAAAfAAAAP4AAAD/AAAB/AAAA/wAAAf8AAAP/AAAH/wAAH/8AAD/+AAB//gAAf/wAAP/4AAP/8AAP/8HAP//3gP/+fgH/wvgAfwfwAPwPgAewP4Ac4PAAM4PAAA4HAAAYDgAAA=="
-   }
+    "r": 27,
+    "b": "AAAH4AAA/4AAD/8AAH/8AD//8AB//+AA///AAH//wAA//8AAH//AAA//4AAH//gAA//8AAH//wAAf//AAB//+AAPw94AB8DjAAPgOAAB4AwAAPAHAAB4AQAAeAAAABwAAAAOAAAABwAAAAMA"
+   },
+   "beak": [
+    0.006,
+    0.238,
+    "L"
+   ]
   },
   "kingfisher": {
    "common": "Belted Kingfisher",
@@ -1405,6 +1405,54 @@
     "c": 32,
     "r": 23,
     "b": "H4AAAH/AAAD/wAAA/+AAAD/wAAA/+AAAH/4AAB//AAAf/4AAH//AAB//4AAP//AAD//8AAf//gAD//+AAP//4Af///gH///8A/8N/ACf/3wAC//+AAAP/gAAAB4="
+   }
+  },
+  "purplemartin": {
+   "common": "Purple Martin",
+   "sci": "Progne subis",
+   "cm": 20,
+   "beak": [
+    0.007,
+    0.585,
+    "L"
+   ],
+   "len": 796,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AA4AAAAeAAAAPgAAAH4AAAB+AAAA/gAAAf4AAAH/AAAD/wAAA/4AAAf/AAAH/wAAB/+AAAP/wAAD/8AAP//gAH//4AD///w/P////B////gP///8A////gH/+A8A/+AAAH/gAAAf8AAAB/gAAAH8AAAAPgAAAA8A"
+   }
+  },
+  "chimneyswift": {
+   "common": "Chimney Swift",
+   "sci": "Chaetura pelagica",
+   "cm": 13,
+   "beak": [
+    0.007,
+    0.548,
+    "L"
+   ],
+   "len": 623,
+   "mask": {
+    "c": 32,
+    "r": 34,
+    "b": "AAAHAAAAHgAAAHwAAAD4AAAD8AAAB+AAAA/gAAA/wAAAf4AAAP8AAAH/AAAD/gAAA/8AAAf/AAAD/4AAH///wH///+B////g////4H///AAf//AAB//AAAH/wAAA/8AAAH/wAAAf+AAAD/wAAAH+AAAAf4AAAD/AAAAH8AAAAfgAAAB+AAAADw=="
+   }
+  },
+  "nighthawk": {
+   "common": "Common Nighthawk",
+   "sci": "Chordeiles minor",
+   "cm": 24,
+   "beak": [
+    0.054,
+    0.12,
+    "L"
+   ],
+   "len": 786,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "D8AAAD/gAAA/4AAAH/gAAA/+AAAP/4AAD//gAA//8AAn//wAN///ADv//+A////8P////j////4///8eB///8gH///8AAf//AAAP/wAAAH8AAAAH"
    }
   }
  }
