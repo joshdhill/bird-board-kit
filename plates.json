@@ -1288,6 +1288,65 @@
     "r": 34,
     "b": "AAA8AAAAPwAAAD+AAAA/wAAAP/gAAH/8AAB/4AAA/8AAAf/AAAP/wAAH/8AAD//AAB//wAAf/8AAP//AAH//gAB//4AA//8AAf//AAH//gAB//wAA//wAQf/8AMH4j/4h8P/+I////jf///gH//8AB/9AAAfAAAAGAAAABgAAAAQAAAAAAAAAA=="
    }
+  },
+  "woodpewee": {
+   "common": "Eastern Wood-Pewee",
+   "sci": "Contopus virens",
+   "cm": 15,
+   "beak": [
+    0.957,
+    0.15,
+    "R"
+   ],
+   "len": 1093,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAAfwAAAP+AAAH/wAAD//gAA//4AAf/wAAf/4AAP/8AAH//AAD//wAB//8AA///AAf//wAH//4AD//+AB///AAf//gAP//4AH//4AD//8AB//8AA/4x8Hv5///4////+P/44AD8AAAA="
+   }
+  },
+  "whiteeyedvireo": {
+   "common": "White-eyed Vireo",
+   "sci": "Vireo griseus",
+   "cm": 13,
+   "beak": [
+    0.996,
+    0.158,
+    "R"
+   ],
+   "len": 982,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAAP4AAAP/gAAH/+AAD//wAD//4AB//wAB//8AA//+AAf//gAP//4AH//+AD///AB///wAf//8AP//+AH///AD///gB///wAf//wHP4f//wP///4D///gA/8HAA="
+   }
+  },
+  "pinewarbler": {
+   "common": "Pine Warbler",
+   "sci": "Setophaga pinus",
+   "cm": 14,
+   "beak": [
+    0.995,
+    0.1,
+    "R"
+   ],
+   "len": 964,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAAH8AAAH/wAAD//AAD//AAD//gAB//wAB//8AA//+AAf//gAf//4AH//+AD///AB///gB///wA///4AD//8AB/f4Bg+CH/4/Az/8MA//wAH/84AB/YAAAcAAAA="
+   }
+  },
+  "kestrel": {
+   "common": "American Kestrel",
+   "sci": "Falco sparverius",
+   "cm": 26,
+   "len": 836,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAAfgAAAP+AAAD/gAAB/4AAA//AAAf/AAAP/wAAH/8AAD//AAB//wAA//8AAP/+AAH//gAB//4AA//8AAf//AAH//gAD//wAA//4AAP/8AEH/+AAD//fwB/3/8A/x//Af5//wP8f/8D/H/4APh/wAHwfgAAAGAAA"
+   }
   }
  }
 }
