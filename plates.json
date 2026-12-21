@@ -1877,6 +1877,38 @@
     "r": 25,
     "b": "AD4AAAB/gAAA/8AAAf8AAAH+AAAB/wAAAf/AAAP/4AAD//AAA//4AAP//AAB//4AAf/+AAH//wAA//+AAH//wAAf//8wD///P////3////z///+e///wD//QAAf4AAAA4AAAAA=="
    }
+  },
+  "osprey": {
+   "common": "Osprey",
+   "sci": "Pandion haliaetus",
+   "cm": 58,
+   "beak": [
+    0.991,
+    0.099,
+    "R"
+   ],
+   "len": 729,
+   "mask": {
+    "c": 32,
+    "r": 44,
+    "b": "AAAA/AAAAf4AAAP/AAAD/wAAD/0AAB/4AAA/8AAA//AAAf/4AAf/+AAP//gAH//4AD//+AB///AA///gAP//4AD//8AB//+AA///AAP//gAH//gAB//wAAf/8AAP/z4AH/7+AB/4/gA/8P8Af8D/AP/A/wD/gH8A/4B/gD8Af8A8AH/AAAB/wAAAf4AAAH+AAAB/wAAAf8AAAH/AAAB/wAAAP8AAAD/AAAAAAAAAAAA="
+   }
+  },
+  "greategret": {
+   "common": "Great Egret",
+   "sci": "Ardea alba",
+   "cm": 99,
+   "beak": [
+    0.882,
+    0.097,
+    "R"
+   ],
+   "len": 812,
+   "mask": {
+    "c": 32,
+    "r": 35,
+    "b": "AAA+AAAAf4AAAH/wAADweAAA4AAAAOAAAAB8AAAAfAAAAB4AAAeeAAAP3gAAP/4AAH/+AAB//AAA//wAAf/8AAP/+AAH//gAB//wAA//8AAf/yAAf/4AAP/+AAB//gAAf7wAAD48AAB8fAAAYHwAEAB+ABA////2/////////////////////h////w="
+   }
   }
  }
 }
