@@ -2241,6 +2241,22 @@
     "r": 27,
     "b": "A/AAAA/4AAAf/AAAD/wAAAP+AAAB/wAAAf/AAAH/4AAB//AAAf/4AAH//AAA//4AAH/+CAB//w4AP/88AA//vAAD//4AB//+AA///gA//PgA/4B8B/wAPj/8AB9//AAPefAAAAGwAAAAIAAA"
    }
+  },
+  "nightheron": {
+   "common": "Black-crowned Night-Heron",
+   "sci": "Nycticorax nycticorax",
+   "cm": 63,
+   "beak": [
+    0.944,
+    0.169,
+    "R"
+   ],
+   "len": 790,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAB/AAAB/4AAD//AAD//+AD///wB///eAf//AAP//wAH//8AB//+AAf//gAP//wAH//4AB//8AA//+AQP//DMH//ASB//AEgf/gB4Hl+gf7////+////////////////f////3////9/////IAA//wAAP/wAAFvo"
+   }
   }
  }
 }
