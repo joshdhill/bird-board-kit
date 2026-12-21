@@ -2380,6 +2380,70 @@
     "r": 47,
     "b": "H4AAAD/AAAB/4AAAf+AAAP/wAABf8AAAH/gAAB/8AAAf/gAAH/8AAB//gAAf/+AAH//gAA//8AAP//gAD//8AAf//AAH//4AA///AAH//wAB//+AAP//gAB//8AAP//gAB//8AAP//wAD//+AB1//wAYP/8A+D/nAf4H8wH/AfgB/wD4Af8AfAH/QD4B/3AeDf/oHw//qA93//4GH//8ABf/8AA//+QAZ//8AM//+AAB//gAAAAAAAAAAAA="
    }
+  },
+  "hornedlark": {
+   "common": "Horned Lark",
+   "sci": "Eremophila alpestris",
+   "cm": 18,
+   "beak": [
+    0.843,
+    0.107,
+    "R"
+   ],
+   "len": 840,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "AAA+AAAAP4AAAH/gAAB/4AAA/4AAA/8AAAf/AAAP/wAAH/8AAD//AAB//wAA//8AAf/+AAP//gAD//wAB//4AD//8AAP/8DAD94BgD/+Afg/+gP4f/sH8P/9v+D////4f////z////8AAAAA"
+   }
+  },
+  "eveninggrosbeak": {
+   "common": "Evening Grosbeak",
+   "sci": "Coccothraustes vespertinus",
+   "cm": 19,
+   "beak": [
+    0.02,
+    0.115,
+    "L"
+   ],
+   "len": 893,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "D8AAAB/gAAB/8AAAf/AAAP/8AAAf/wAAD/+AAA//wAAP//AAD//4AAf//AB///4Af//+AP///wD///+Af///wP///+D////4f//9vH////4f////D////gf/f/wCfj//AEQ/3wAABwI="
+   }
+  },
+  "redpoll": {
+   "common": "Common Redpoll",
+   "sci": "Acanthis flammea",
+   "cm": 13,
+   "beak": [
+    0.873,
+    0.112,
+    "R"
+   ],
+   "len": 830,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "AAAPwAAAH+AAAD/wAAB/8AAB/+AAA//AAAf/wAAP/8AAH//AAD//wAB//8AA//+AAP//AAH//wAD//xfB////wf//4Af//4AP//gAP2/wAD7/QAAM/gAAA+4AAAeMAAADDAAAAAwAAAAMAAA"
+   }
+  },
+  "redcrossbill": {
+   "common": "Red Crossbill",
+   "sci": "Loxia curvirostra",
+   "cm": 16,
+   "beak": [
+    0.007,
+    0.151,
+    "L"
+   ],
+   "len": 901,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "D4AAAB/gAAA/8AAA//AAAP/4AAC//AAAD/8AAA//gAAP/8AAD//wAA//+AAH//wAB//+AAP//w4B//++Af///gH//+AB///wA///+AP///wP//++B/++Hx//HAY//gAAPPAAABBwAAA="
+   }
   }
  }
 }
