@@ -1679,6 +1679,81 @@
     "r": 20,
     "b": "A/AAAAf4AAAP+AAAB/wAAAP/AAAD/4AAA//AAAH/4AAB//gAAf/8AED//gBg//8AeH//wH8f/+An///8AP/n/gA/8zwAA//8AAAP/gAAAB4="
    }
+  },
+  "wildturkey": {
+   "common": "Wild Turkey",
+   "sci": "Meleagris gallopavo",
+   "cm": 110,
+   "len": 695,
+   "mask": {
+    "c": 32,
+    "r": 34,
+    "b": "DwAAAB8AAAA/AAAAD4AAAAeAAAAHgAAAB8AAAAfAAAAH8AAAB/wAAAf/AAAH/8AAB//wAAf/+AAP//wAD//+AA///wAP//8AD///gA7//8AAf//gAB//8AAP//gAD8/8AAbOfgAG//8d///+f////n////5////+f////n////5////8AAAAAA=="
+   }
+  },
+  "rosebreasted": {
+   "common": "Rose-breasted Grosbeak",
+   "sci": "Pheucticus ludovicianus",
+   "cm": 20,
+   "beak": [
+    0.006,
+    0.106,
+    "L"
+   ],
+   "len": 934,
+   "mask": {
+    "c": 32,
+    "r": 29,
+    "b": "H8AAAD/gAAD/4AAA//AAAH/4AAAf/gAAH/8AAB//gAAf/+AAH//wAB//8AAP//gAD//8AAf//gAH//8AA///AAH//4A8f//AP///4D/z8/A//8P4B//j/AD//94AD///AAf//AAAH/8AAAD/AAAAPwAAAAY="
+   }
+  },
+  "bluegrosbeak": {
+   "common": "Blue Grosbeak",
+   "sci": "Passerina caerulea",
+   "cm": 17,
+   "beak": [
+    0.852,
+    0.163,
+    "R"
+   ],
+   "len": 782,
+   "mask": {
+    "c": 32,
+    "r": 22,
+    "b": "AAAfgAAAf+AAAP/wAAH/4AAH/4AAD/+AAD//AAB//wAA//8AAf//AAH//gAD//4AB//4MA//8/wP///+B8//nw//+AAf/wAAf/4AAP/gAAD8AAAA+AAAAA=="
+   }
+  },
+  "orchardoriole": {
+   "common": "Orchard Oriole",
+   "sci": "Icterus spurius",
+   "cm": 17,
+   "beak": [
+    0.108,
+    0.077,
+    "L"
+   ],
+   "len": 871,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "A/AAAB/4AAAf+AAAA/wAAAH+AAAB/wAAAf+AAAH/wAAB/+AAAf/wAAD/+AAA//wAAH/+CAA//g4AH/8+AA//vAAH/74AB//+AA///gA//PgA/4B8B/wAPj/8AB9//AAAefAAAAGwAAA="
+   }
+  },
+  "ybcuckoo": {
+   "common": "Yellow-billed Cuckoo",
+   "sci": "Coccyzus americanus",
+   "cm": 30,
+   "beak": [
+    0.96,
+    0.06,
+    "R"
+   ],
+   "len": 952,
+   "mask": {
+    "c": 32,
+    "r": 38,
+    "b": "AAAH4AAAD/4AAB/+AAAf8AAAP+AAAD/AAAB/wAAB/8AAA//AAAf/wAAP/8AAH/+AAB//gAA//4AAf/8AAH//4AD//8AA////Af///wH///gD/+/8A///3Af///4H//78D//4Hh//gAYf/wAAP/+AAH/ngAD/wYAA/4AAAH+AAAA/AAAAfwAAAH8AAAB+AAAAfgAAAHwAAAA="
+   }
   }
  }
 }
