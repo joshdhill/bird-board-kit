@@ -1518,6 +1518,70 @@
     "r": 23,
     "b": "A/AAAB/8AAA//AAAB/4AAAP/gAAB/8AAAf/gAAH/8AAB//gAAf/8AAD//AAAf/4AAD/+APAf/wD+B/+A//z/wP/9/+A////wP///8AD///4AD///AAAf/wAAAH8="
    }
+  },
+  "parula": {
+   "common": "Northern Parula",
+   "sci": "Setophaga americana",
+   "cm": 11,
+   "beak": [
+    0.968,
+    0.096,
+    "R"
+   ],
+   "len": 810,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAAH8AAAD/wAAD/+AAD/+AAB//gAB//wAA//8AA///AAf//wAP//4AH//+AD///AB///hwf//g8Pw/h8P4Gf/H8D/4geB/4ACD/AAAH4AAA/+AAAPxAAADAAAAA="
+   }
+  },
+  "magnoliawarbler": {
+   "common": "Magnolia Warbler",
+   "sci": "Setophaga magnolia",
+   "cm": 13,
+   "beak": [
+    0.445,
+    0.098,
+    "R"
+   ],
+   "len": 545,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAB+AAAB/wAAA/+AAAD/gAAA/4AAAf+AAAP/gAAH/4AAD/+AAB//gAA//4AAf/8AAP//AAH//g4D//h/B//x/w/8P8A///8A///8AP//gAA/+gAAf8AAADwAAAA="
+   }
+  },
+  "btgwarbler": {
+   "common": "Black-throated Green Warbler",
+   "sci": "Setophaga virens",
+   "cm": 12,
+   "beak": [
+    0.929,
+    0.112,
+    "R"
+   ],
+   "len": 810,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "AAAP4AAAH/gAAH/8AAD/8AAD/+AAB//gAA//wAA//8AAf//AAH//gAD//4AB//8AA//+AAf/+AYP7+AePwQ//34H/+F8f/4AP/8YAD/gAAA="
+   }
+  },
+  "chestnutsided": {
+   "common": "Chestnut-sided Warbler",
+   "sci": "Setophaga pensylvanica",
+   "cm": 13,
+   "beak": [
+    0.048,
+    0.1,
+    "L"
+   ],
+   "len": 877,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "B/AAAB/4AAB//AAAD/4AAAf/AAAD/8AAA//gAAP/8AAD//gAAf/8AAH//AAA//4GAH//BwA//w4AH/+cAAf//AAP//AAH//wAP/weAP/gDwf8AAe/wAADvgAAADgAAAA"
+   }
   }
  }
 }
