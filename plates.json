@@ -1582,6 +1582,103 @@
     "r": 24,
     "b": "B/AAAB/4AAB//AAAD/4AAAf/AAAD/8AAA//gAAP/8AAD//gAAf/8AAH//AAA//4GAH//BwA//w4AH/+cAAf//AAP//AAH//wAP/weAP/gDwf8AAe/wAADvgAAADgAAAA"
    }
+  },
+  "foxsparrow": {
+   "common": "Fox Sparrow",
+   "sci": "Passerella iliaca",
+   "cm": 18,
+   "beak": [
+    0.825,
+    0.131,
+    "R"
+   ],
+   "len": 778,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAA/AAAAf4AAAP/gAAf/wAAP/4AAP/8AAH//AAD//wAB//8AA///AAP//gAH//4AB//8AAf/+AAP//Bof//5/H////x////8/////vhgf/5wADge"
+   }
+  },
+  "sharpshinned": {
+   "common": "Sharp-shinned Hawk",
+   "sci": "Accipiter striatus",
+   "cm": 28,
+   "len": 767,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "APwAAAD8AAAB/gAAAH8AAAB/gAAAf8AAAH/gAAB/8AAAf/AAAH/4AAA//AAAP/wAAB/+AAAf/gAAD/8AAAf/AAAD/wAAA/+AAAP//AAHn/4AD//+AH///wP///gf///4P//AfD/4ADw/wAAcPgAAADAAAAAAAAAA"
+   }
+  },
+  "redheaded": {
+   "common": "Red-headed Woodpecker",
+   "sci": "Melanerpes erythrocephalus",
+   "cm": 23,
+   "len": 748,
+   "mask": {
+    "c": 32,
+    "r": 59,
+    "b": "A/gAAA/8AAAP/4AAH//4AB//8AAf/wAAP/4A8D/8AfA//AP8H/wD/D/+A/w//gP/f/8H/3//B/5//4f8//+P+P//j/j//9/4///f8P////D////w////8P///+D////g////4P///+D////g////4P///8D////A////wP///8D////Af///gH/+/4B///+Af/3/wD/5/+A/+f/AP/H/wB/x/8Af8/+AH/P/gB/z/4Af8/+AH/f/AB7//4Acf/8AHH//ABw//wAMP/8AAD/+AAAf/gAAH/4AAB/+AAAP/gAAD/4AAAAAAAAAAAA="
+   }
+  },
+  "gnatcatcher": {
+   "common": "Blue-gray Gnatcatcher",
+   "sci": "Polioptila caerulea",
+   "cm": 11,
+   "len": 738,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "BgAAAAcAAAAHgAAAB4AAAAfAAAADwAAAAeAAAADwAAAA8AfwAHg//AA9//4AP//wAD//4AAf/+AAf//AAH//gAB//4IAA/4HAAP4HgABP/gAA7/wAAf+AAAfwAAA/AAAP/gAAD+wAAA="
+   }
+  },
+  "hummingbird": {
+   "common": "Ruby-throated Hummingbird",
+   "sci": "Archilochus colubris",
+   "cm": 9,
+   "beak": [
+    0.117,
+    0.091,
+    "L"
+   ],
+   "len": 771,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "AHwAAB/+AAAH/gAAAH8AAAB/gAAAf8AAAH/wAAB/+AAAP/wAAD/+AAA//wAAH/+CAA///gAH//cAH//wAf7n+AeAAP48AAA++AAAHMAAAAA="
+   }
+  },
+  "easternkingbird": {
+   "common": "Eastern Kingbird",
+   "sci": "Tyrannus tyrannus",
+   "cm": 21,
+   "beak": [
+    0.994,
+    0.119,
+    "R"
+   ],
+   "len": 857,
+   "mask": {
+    "c": 32,
+    "r": 42,
+    "b": "AAAPwAAAD+AAAB/wAAAf/AAAP/8AAD//AAB/+AAAf/AAAP/wAAH/8AAD//AAB//4AAf/+AAP//gAH//wAB//8AA///AAP//gAH//4AB//8AAf//AAP//gAD//wAA//4AAf/8AAH/+AAB//AAA/0wAAP5mAAH//8AD///4A////wf////P////3///////////////+////8P////D////wf///8AAAAA"
+   }
+  },
+  "roughwinged": {
+   "common": "Northern Rough-winged Swallow",
+   "sci": "Stelgidopteryx serripennis",
+   "cm": 13,
+   "beak": [
+    0.141,
+    0.129,
+    "L"
+   ],
+   "len": 725,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "A/AAAAf4AAAP+AAAB/wAAAP/AAAD/4AAA//AAAH/4AAB//gAAf/8AED//gBg//8AeH//wH8f/+An///8AP/n/gA/8zwAA//8AAAP/gAAAB4="
+   }
   }
  }
 }
