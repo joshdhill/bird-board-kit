@@ -2113,6 +2113,134 @@
     "r": 28,
     "b": "AAA/AAAAf+AAAP/wAAH/wAAD/4AAB/8AAB//AAA//wAAf/8AAH/+AAD//gAB//4AAf/8AAP/+AAH//AAB//AAA/fAAAPjYD/HgT//zwH//88f///e////3////7////g///4AP//wAD//gAAf/AAAA=="
    }
+  },
+  "wormeating": {
+   "common": "Worm-eating Warbler",
+   "sci": "Helmitheros vermivorum",
+   "cm": 13,
+   "beak": [
+    0.088,
+    0.077,
+    "L"
+   ],
+   "len": 854,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AfgAAB/8AAAf/AAAA/4AAAH/AAAB/8AAAf/gAAH/8AAA//gAAP/8AAD//gAAf/8AAH//gAA//4DgH//g8Af/8P/f//D//sB8///wHv///gcD///jAB///AAB//8AAAf/AAAAPg=="
+   }
+  },
+  "nashville": {
+   "common": "Nashville Warbler",
+   "sci": "Leiothlypis ruficapilla",
+   "cm": 12,
+   "beak": [
+    0.897,
+    0.104,
+    "R"
+   ],
+   "len": 826,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AAAfgAAAf+AAAP/4AAP/8AAH/8AAD/+AAB//gAA//wAAf/8AAP//AAH//gAD//wAB//4AA//8AMP//BuD9h//B8//8B/v9gA//6AAP//gAA//wAAf+IAAH3AAABxwAAAcMAAAA=="
+   }
+  },
+  "blackburnian": {
+   "common": "Blackburnian Warbler",
+   "sci": "Setophaga fusca",
+   "cm": 13,
+   "beak": [
+    0.006,
+    0.084,
+    "L"
+   ],
+   "len": 893,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "D8AAAH/gAAD/8AAAP/gAAB/+AAAP/4AAD//AAAf/4AAH//gAB//8AAP//gAD//4AAf//BgD//88A////Af//+AH///gD///+A////xv//98f//+ED///AB//AAA//gAAOPAAADBgAAA="
+   }
+  },
+  "canadawarbler": {
+   "common": "Canada Warbler",
+   "sci": "Cardellina canadensis",
+   "cm": 13,
+   "beak": [
+    0.84,
+    0.08,
+    "R"
+   ],
+   "len": 828,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "AAB/AAAA/8AAAf/gAAP/AAAH/wAAD/4AAB/+AAA//gAAf/4AAP/8AAH//AAD//n+A//7/gf/8/4H/+L+D/+POA+ef7AfG/9gPAz//nwP//78///+/////u//934f/wA+H/gAPg/AAAQPAAAA"
+   }
+  },
+  "savannahsparrow": {
+   "common": "Savannah Sparrow",
+   "sci": "Passerculus sandwichensis",
+   "cm": 14,
+   "beak": [
+    0.821,
+    0.071,
+    "R"
+   ],
+   "len": 772,
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "AAAfAAAAf4AAAP/gAAH/wAAH/wAID/8ACB//AAw//wAMf/8ADP//ABf//gAP//4AL//8ADf/+AAf/+AAHw/HwD8H/4B/gH4A/4A/ADeAQcAjsMB4B/mYHgPp/AYD//+AAf/P8AH/7QAAAAGAAAAAAA=="
+   }
+  },
+  "lincolnssparrow": {
+   "common": "Lincoln's Sparrow",
+   "sci": "Melospiza lincolnii",
+   "cm": 14,
+   "beak": [
+    0.006,
+    0.148,
+    "L"
+   ],
+   "len": 865,
+   "mask": {
+    "c": 32,
+    "r": 22,
+    "b": "HwAAAD+AAAD/wAAA/+AAAD/wAAA//AAAP/8AAD//gAAf/+AAH//wAB//+AAf//wAD//+AAf//4AD///vAf/w/wB///wf///PD//xw3//AAA/wAAAOAAAAA=="
+   }
+  },
+  "meadowlark": {
+   "common": "Eastern Meadowlark",
+   "sci": "Sturnella magna",
+   "cm": 24,
+   "beak": [
+    0.992,
+    0.056,
+    "R"
+   ],
+   "len": 911,
+   "mask": {
+    "c": 32,
+    "r": 37,
+    "b": "AAAH8AAAD/8AAB//AAAf8AAAP+AAAH/gAAD/4AAD/+AAB//gAA//4AAf/+AAP//gAH//4AD//+AA///AAf//wAP//4AD//+AB///AAf//gAP//gAD//gAAf/gAAPx/AAD4P+AB4P/yA+X/9gPD//SHy///D4///g8P//wPB///gA///4Af//+AH//3ABAAAAAgAAAA=="
+   }
+  },
+  "summertanager": {
+   "common": "Summer Tanager",
+   "sci": "Piranga rubra",
+   "cm": 18,
+   "beak": [
+    0.099,
+    0.074,
+    "L"
+   ],
+   "len": 880,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "A/AAAA/4AAAf/AAAD/wAAAP+AAAB/wAAAf/AAAH/4AAB//AAAf/4AAH//AAA//4AAH/+CAB//w4AP/88AA//vAAD//4AB//+AA///gA//PgA/4B8B/wAPj/8AB9//AAPefAAAAGwAAAAIAAA"
+   }
   }
  }
 }
