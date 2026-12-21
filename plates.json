@@ -1754,6 +1754,65 @@
     "r": 38,
     "b": "AAAH4AAAD/4AAB/+AAAf8AAAP+AAAD/AAAB/wAAB/8AAA//AAAf/wAAP/8AAH/+AAB//gAA//4AAf/8AAH//4AD//8AA////Af///wH///gD/+/8A///3Af///4H//78D//4Hh//gAYf/wAAP/+AAH/ngAD/wYAA/4AAAH+AAAA/AAAAfwAAAH8AAAB+AAAAfgAAAHwAAAA="
    }
+  },
+  "warblingvireo": {
+   "common": "Warbling Vireo",
+   "sci": "Vireo gilvus",
+   "cm": 13,
+   "beak": [
+    0.918,
+    0.117,
+    "R"
+   ],
+   "len": 865,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AAAPwAAAP+AAAH/8AAB//AAB/+AAA//AAAf/wAAP/4AAH/+AAD//gAB//4AA//8ADv//AP///gD///wAf//wPv//4/j//H/A9//+AD///AA//xwA/+X+AP4AfAD8AOAAPAAAAA=="
+   }
+  },
+  "ytvireo": {
+   "common": "Yellow-throated Vireo",
+   "sci": "Vireo flavifrons",
+   "cm": 14,
+   "len": 670,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "AAD+AAAB/wAAB/+AAAP/gAAA/8AAAf/AAAP/wAAP/8AAH//AAD//wAB//4AA//+AAf//gAH//wAD//4AB//8AA//8P4H///+D+f//h////4////0///+AP//4AD//wAA/+AAAPwAAADgAAAA"
+   }
+  },
+  "ytwarbler": {
+   "common": "Yellow-throated Warbler",
+   "sci": "Setophaga dominica",
+   "cm": 13,
+   "beak": [
+    0.961,
+    0.071,
+    "R"
+   ],
+   "len": 829,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AAAH4AAAD/gAAH/+AAH/+AAD//AAD//gAD//4AB//8AA///AA///gGf//4B///8Af//8AA//+AA///gAf//8CP7//Bw8///+GH///wD9Wf8A+aD+APyA/wHeAHsAXwAA"
+   }
+  },
+  "louisianawaterthrush": {
+   "common": "Louisiana Waterthrush",
+   "sci": "Parkesia motacilla",
+   "cm": 15,
+   "beak": [
+    0.006,
+    0.085,
+    "L"
+   ],
+   "len": 799,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "D8AAAH/gAAD/8AAAH/gAAA/+AAAP/4AAB//ADwf/8P8H////B///8AP//8AD//+AAf//gAD//AAIP/AAH7/AAD//AAB//+AAf//4AD///wAP///AB///4AAf/+AAA//gAAB/4A=="
+   }
   }
  }
 }
