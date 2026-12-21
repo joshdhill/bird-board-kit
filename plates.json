@@ -1909,6 +1909,33 @@
     "r": 35,
     "b": "AAA+AAAAf4AAAH/wAADweAAA4AAAAOAAAAB8AAAAfAAAAB4AAAeeAAAP3gAAP/4AAH/+AAB//AAA//wAAf/8AAP/+AAH//gAB//wAA//8AAf/yAAf/4AAP/+AAB//gAAf7wAAD48AAB8fAAAYHwAEAB+ABA////2/////////////////////h////w="
    }
+  },
+  "swainsons": {
+   "common": "Swainson's Thrush",
+   "sci": "Catharus ustulatus",
+   "cm": 18,
+   "beak": [
+    0.102,
+    0.072,
+    "L"
+   ],
+   "len": 878,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "A/AAAB/4AAAf/AAAA/wAAAH/AAAB/4AAAf/AAAP/4AAD//AAAf/4AAH//AAB//4AAf//AAD//wAAf/+AAD//wPAP/+D/P/vw///AeP//4Dz///weA///hwC///MAA//+AAAH/wAAAD8="
+   }
+  },
+  "greenheron": {
+   "common": "Green Heron",
+   "sci": "Butorides virescens",
+   "cm": 46,
+   "len": 725,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "AAAAEAAAADAAAABwAAAAegP4AH4H/4B8D//j/D//+/7///77A///8QP///wB///+Af//+gD///oA///6AH//8wAf//ECB//5/4D/8P/h//D////4///////////////+/////v////7////+f////j////wAAAAA"
+   }
   }
  }
 }
