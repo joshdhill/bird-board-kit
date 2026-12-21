@@ -1990,6 +1990,129 @@
     "r": 32,
     "b": "B8AAAA/gAAB/4AAA/+AAAAfgAAAP4AAAD/AAAA/8AAAP/wAAD//AAA//8AAP//gAD//8AAf//wAH///AA///+AH///8Af///AA///wAMADgADAAAAAwAAAAMAAAP//gAP///AB///wAf//8AH///AP////7////+/////n////g="
    }
+  },
+  "cormorant": {
+   "common": "Double-crested Cormorant",
+   "sci": "Nannopterum auritum",
+   "cm": 82,
+   "len": 654,
+   "mask": {
+    "c": 32,
+    "r": 43,
+    "b": "AH8AAAD/8AAA//AAAP4AAAD4AAAA8AAAAPAAAADwAAAA8AAAAPAAAAH4AAAB/AAAAf4AAAH/gAAB/8AAAf/gAAH/4AAA//AAAP/4AAD/+AAAf/wAAH/8AAA//AAAH/4AAA/+AAAP/gAAB/4AAAf+AAAH/gAAB78AAP//AAH//4AB//+AAf//gAH//8AB///gAf//4B///+B////+//////////9/////H////A=="
+   }
+  },
+  "whippoorwill": {
+   "common": "Eastern Whip-poor-will",
+   "sci": "Antrostomus vociferus",
+   "cm": 25,
+   "beak": [
+    0.055,
+    0.12,
+    "L"
+   ],
+   "len": 796,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "D8AAAD/gAAB/4AAAH/gAAA/+AAAP/4AAD//gAA//8ABn//wAd///ADv//+B////8f////n////4///9/B////gH///4AAf/+AAAP/gAAAH4AAAAG"
+   }
+  },
+  "leastflycatcher": {
+   "common": "Least Flycatcher",
+   "sci": "Empidonax minimus",
+   "cm": 13,
+   "beak": [
+    0.148,
+    0.1,
+    "L"
+   ],
+   "len": 797,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "APwAAAP+AAAP/gAAA/8AAAH/gAAA/8AAAP/gAAD/8AAA//gA4H/8AP5//gB/P/4A3z//APkP/wB+J/+AH/f/xwf8R88B/8H+AP/8+ADw//4A8AP/APAAHwBgAAg="
+   }
+  },
+  "woodcock": {
+   "common": "American Woodcock",
+   "sci": "Scolopax minor",
+   "cm": 28,
+   "beak": [
+    0.962,
+    0.369,
+    "R"
+   ],
+   "len": 747,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAB8AAAA/AAAAf4AAAP+AAAP/4AAP//AAP/94AH//HgD//4eB//+Bg///gAf//wAP//8AH//+AB///gAf//wAAf/wAA///gA/////P//////////////////////////f///+A7//gA="
+   }
+  },
+  "willowflycatcher": {
+   "common": "Willow Flycatcher",
+   "sci": "Empidonax traillii",
+   "cm": 15,
+   "beak": [
+    0.852,
+    0.109,
+    "R"
+   ],
+   "len": 813,
+   "mask": {
+    "c": 32,
+    "r": 24,
+    "b": "AAA/AAAAf4AAAP/wEAH/wBgD/wALB/8AD4//ADwf/wA/v/4Af//+APh//gDw//wAff/4AD//8AAn/4AAB//g8A+///4eGH//PhwP/nwMB/74BAM78AAAHAAAAAwAAAAE"
+   }
+  },
+  "northernwaterthrush": {
+   "common": "Northern Waterthrush",
+   "sci": "Parkesia noveboracensis",
+   "cm": 15,
+   "beak": [
+    0.928,
+    0.089,
+    "R"
+   ],
+   "len": 810,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "AAAH4AAAH/gAAD/8AAB/4AAB/+AAB//AAA//wAA//8AAf/+AAP//gAH//4AD//8AB///AA///gB///gA/h/gAPgD//BwH//8AH///gD///8P////H////B///8A///8AP//4AD//gAA="
+   }
+  },
+  "hoodedwarbler": {
+   "common": "Hooded Warbler",
+   "sci": "Setophaga citrina",
+   "cm": 13,
+   "beak": [
+    0.448,
+    0.101,
+    "R"
+   ],
+   "len": 571,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAB+AAAA/wAAA/+AAAD/gAAA/4AAAf+AAAP/gAAH/4AAD/+AAB//gAA//4AAf/9uAH/+/gD//P8B//h/A//x/wfmP/wfh//wf7/84H//AOB/8ABA//AAAOCAAAA="
+   }
+  },
+  "kentuckywarbler": {
+   "common": "Kentucky Warbler",
+   "sci": "Geothlypis formosa",
+   "cm": 13,
+   "beak": [
+    0.875,
+    0.084,
+    "R"
+   ],
+   "len": 841,
+   "mask": {
+    "c": 32,
+    "r": 28,
+    "b": "AAA/AAAAf+AAAP/wAAH/wAAD/4AAB/8AAB//AAA//wAAf/8AAH/+AAD//gAB//4AAf/8AAP/+AAH//AAB//AAA/fAAAPjYD/HgT//zwH//88f///e////3////7////g///4AP//wAD//gAAf/AAAA=="
+   }
   }
  }
 }
