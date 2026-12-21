@@ -2257,6 +2257,129 @@
     "r": 30,
     "b": "AAB/AAAB/4AAD//AAD//+AD///wB///eAf//AAP//wAH//8AB//+AAf//gAP//wAH//4AB//8AA//+AQP//DMH//ASB//AEgf/gB4Hl+gf7////+////////////////f////3////9/////IAA//wAAP/wAAFvo"
    }
+  },
+  "tennesseewarbler": {
+   "common": "Tennessee Warbler",
+   "sci": "Leiothlypis peregrina",
+   "cm": 12,
+   "beak": [
+    0.128,
+    0.11,
+    "L"
+   ],
+   "len": 688,
+   "mask": {
+    "c": 32,
+    "r": 20,
+    "b": "AfgAAAf8AAAP/wAAAf/AAAH/8AAA//gAAP/8AAB//gAAP/8BAB//xxgP//wPw//gf8f8eP+f8Dz/fkAYP/3wAD/f+AD/g/AA8YHwAIABgAA="
+   }
+  },
+  "baybreasted": {
+   "common": "Bay-breasted Warbler",
+   "sci": "Setophaga castanea",
+   "cm": 14,
+   "beak": [
+    0.479,
+    0.077,
+    "L"
+   ],
+   "len": 697,
+   "mask": {
+    "c": 32,
+    "r": 30,
+    "b": "B/AAAA/8AAAf/wAAP/wAAD/wAAA/8AAAf/gAAH/8AAA//gAAP/8AAD//wAA//+AAP//wAD//+AAf//wAD//8AA///hwH///8Wf//+H7///x+P//wfn//+H//nHw//jw+H/w4Hx/gAA1/4AAA/+AAAHfgAABHgAAA"
+   }
+  },
+  "wilsonswarbler": {
+   "common": "Wilson's Warbler",
+   "sci": "Cardellina pusilla",
+   "cm": 12,
+   "beak": [
+    0.448,
+    0.101,
+    "R"
+   ],
+   "len": 563,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAB+AAAA/wAAA/+AAAD/gAAA/4AAAf+AAAP/gAAH/4AAD/+AAB//gAA//4AAf/9uAP/+/gD//P8B//h/A//x/wf+P/gP///wH//84H//AOB/4ADA//AAAPmAAAA="
+   }
+  },
+  "graycheeked": {
+   "common": "Gray-cheeked Thrush",
+   "sci": "Catharus minimus",
+   "cm": 17,
+   "beak": [
+    0.56,
+    0.082,
+    "L"
+   ],
+   "len": 639,
+   "mask": {
+    "c": 32,
+    "r": 27,
+    "b": "AH4AAAD/wAAA/8AAAf8AAAH+AAAB/wAAA/+AAAP/wAAD/+AAA//wAAP/+AAD//wAA//+AAH//wAB//8AAP//gAA//8DwH//g/7//4P//gPD///A8///8HgP//88AH///AAP//wAAA/8AAAA/"
+   }
+  },
+  "hoodedmerganser": {
+   "common": "Hooded Merganser",
+   "sci": "Lophodytes cucullatus",
+   "cm": 45,
+   "beak": [
+    0.968,
+    0.403,
+    "R"
+   ],
+   "len": 774,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAAPgAAAH8AAAD/gAAA/4AAAf/AAAH/wAAA/8AAAP/wAAB/+AAEPwAB//8AD///gH///8H////5/////f////n////5////+P////B////gAAAAA"
+   }
+  },
+  "commonmerganser": {
+   "common": "Common Merganser",
+   "sci": "Mergus merganser",
+   "cm": 63,
+   "beak": [
+    0.03,
+    0.186,
+    "L"
+   ],
+   "len": 789,
+   "mask": {
+    "c": 32,
+    "r": 17,
+    "b": "A/AAAAfwAAA/8AAAf/AAAAHwAAAB4AAAA+PAAAf//AAH///AB////n////5////+f////n////5////8P////AAAAAA="
+   }
+  },
+  "herringgull": {
+   "common": "Herring Gull",
+   "sci": "Larus argentatus",
+   "cm": 60,
+   "beak": [
+    0.96,
+    0.119,
+    "R"
+   ],
+   "len": 832,
+   "mask": {
+    "c": 32,
+    "r": 32,
+    "b": "AAAD4AAAB/AAAAf+AAAH/gAAB+AAAAfgAAAP8AAAP/AAAf/wAAf/8AAP//AAP//wAH//4AH//+AD///AH///gP///wD///wA///wABgAcAAAAHAAAABwAAAA/4AAf//4AP//+AB///gAf//4AH//+B////8/////P////wAAAAA="
+   }
+  },
+  "harrier": {
+   "common": "Northern Harrier",
+   "sci": "Circus hudsonius",
+   "cm": 46,
+   "len": 683,
+   "mask": {
+    "c": 32,
+    "r": 47,
+    "b": "H4AAAD/AAAB/4AAAf+AAAP/wAABf8AAAH/gAAB/8AAAf/gAAH/8AAB//gAAf/+AAH//gAA//8AAP//gAD//8AAf//AAH//4AA///AAH//wAB//+AAP//gAB//8AAP//gAB//8AAP//wAD//+AB1//wAYP/8A+D/nAf4H8wH/AfgB/wD4Af8AfAH/QD4B/3AeDf/oHw//qA93//4GH//8ABf/8AA//+QAZ//8AM//+AAB//gAAAAAAAAAAAA="
+   }
   }
  }
 }
