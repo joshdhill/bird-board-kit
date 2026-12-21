@@ -1936,6 +1936,60 @@
     "r": 30,
     "b": "AAAAEAAAADAAAABwAAAAegP4AH4H/4B8D//j/D//+/7///77A///8QP///wB///+Af//+gD///oA///6AH//8wAf//ECB//5/4D/8P/h//D////4///////////////+/////v////7////+f////j////wAAAAA"
    }
+  },
+  "palmwarbler": {
+   "common": "Palm Warbler",
+   "sci": "Setophaga palmarum",
+   "cm": 13,
+   "beak": [
+    0.85,
+    0.072,
+    "R"
+   ],
+   "len": 821,
+   "mask": {
+    "c": 32,
+    "r": 23,
+    "b": "AAAfgAAAf/AAAP/gAAH/gAAD/4AAB/8AAA//AAAf/wAAP/8AAH//AAB//gAA//4AAf/8BgP/8A8D/+B/A+X/8AfGf4APB/4AD//oAP//AAD/wAAAfAAAAHgAAAA="
+   }
+  },
+  "broadwinged": {
+   "common": "Broad-winged Hawk",
+   "sci": "Buteo platypterus",
+   "cm": 39,
+   "len": 682,
+   "mask": {
+    "c": 32,
+    "r": 31,
+    "b": "APwAAAH+AAAB/gAAAf8AAAB/wAAAf+AAAH/4AAB//AAAf/4AAH/+AAB//wAAP/+AAD//gAAf/8QAD//eAAf//gAD//8AAf//AAP//AAf//wAP//+Af/+HA//+AA//8AAP/4AAD/4AAA/wAAAPwAAAD4AAAAQAAAAAAAAAA=="
+   }
+  },
+  "merlin": {
+   "common": "Merlin",
+   "sci": "Falco columbarius",
+   "cm": 27,
+   "len": 673,
+   "mask": {
+    "c": 32,
+    "r": 55,
+    "b": "AAAD+AAAD/wAAB/+AAA//gAAP/8AAH//AAH//wAD//wAD//4AB//+AAf//gAP//4AH//+AB///gA///4AP//8AH///AB///wA///4AP//+AD///AA///wAf//4AH//8AB//+AAf//AAH//gAD//wAA//4AAP//4AH//+AB/7/gA/+/4AP/P+AH/h/gB/5/wA/8f+AO/H/wDPg/4AH4P+AB+D/gAfA/4APwP/AD8D/wA+Af8APgH/AAwB/wAAAf+AAAH/gAAB/8AAAf/AAAD/wAAAAAAAAAAAAAAAAA=="
+   }
+  },
+  "ringbilledgull": {
+   "common": "Ring-billed Gull",
+   "sci": "Larus delawarensis",
+   "cm": 48,
+   "beak": [
+    0.026,
+    0.12,
+    "L"
+   ],
+   "len": 852,
+   "mask": {
+    "c": 32,
+    "r": 32,
+    "b": "B8AAAA/gAAB/4AAA/+AAAAfgAAAP4AAAD/AAAA/8AAAP/wAAD//AAA//8AAP//gAD//8AAf//wAH///AA///+AH///8Af///AA///wAMADgADAAAAAwAAAAMAAAP//gAP///AB///wAf//8AH///AP////7////+/////n////g="
+   }
   }
  }
 }
