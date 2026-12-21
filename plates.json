@@ -1813,6 +1813,70 @@
     "r": 25,
     "b": "D8AAAH/gAAD/8AAAH/gAAA/+AAAP/4AAB//ADwf/8P8H////B///8AP//8AD//+AAf//gAD//AAIP/AAH7/AAD//AAB//+AAf//4AD///wAP///AB///4AAf/+AAA//gAAB/4A=="
    }
+  },
+  "bbcuckoo": {
+   "common": "Black-billed Cuckoo",
+   "sci": "Coccyzus erythropthalmus",
+   "cm": 30,
+   "beak": [
+    0.007,
+    0.076,
+    "L"
+   ],
+   "len": 1030,
+   "mask": {
+    "c": 32,
+    "r": 35,
+    "b": "D8AAAH/gAAD/8AAAH/AAAA/4AAAH+AAAB/wAAAf/AAAH/4AAB//AAAP/4AAD//AAA//4AAP/+AAB//wEAf/+3AD//ngAf/9+AD//fgAP//wAB//+DAf//w4P/+AH///wH//D8H/+A+D//AHw3+AB+H/gAPg/cAB8HDAAfhgAAD4AAAA/AAAAHwAAAA8="
+   }
+  },
+  "btbwarbler": {
+   "common": "Black-throated Blue Warbler",
+   "sci": "Setophaga caerulescens",
+   "cm": 13,
+   "beak": [
+    0.859,
+    0.11,
+    "R"
+   ],
+   "len": 755,
+   "mask": {
+    "c": 32,
+    "r": 21,
+    "b": "AAAfgAAAf8AAAP/wAAP/wAAP/4AAH/8AAD//AAB//gAA//4AAf/+gwP//f8H//v/D//h/Q/v//wfj//eP3/5zn/+AcJ/8AAAf4AAAHgAAABAAAAA"
+   }
+  },
+  "blackpoll": {
+   "common": "Blackpoll Warbler",
+   "sci": "Setophaga striata",
+   "cm": 14,
+   "beak": [
+    0.006,
+    0.08,
+    "L"
+   ],
+   "len": 899,
+   "mask": {
+    "c": 32,
+    "r": 26,
+    "b": "D8AAAH/gAAD/8AAAP/wAAB/+AAAP/4AAB//AAAf/4AAH//gAB//8AAP//gAD//4AAf//BgD//88A////Af//+AH///gD///+A////wv/x98f/8eED//BAB//AAA//gAAOPAAADBgAAA="
+   }
+  },
+  "veery": {
+   "common": "Veery",
+   "sci": "Catharus fuscescens",
+   "cm": 18,
+   "beak": [
+    0.554,
+    0.092,
+    "L"
+   ],
+   "len": 620,
+   "mask": {
+    "c": 32,
+    "r": 25,
+    "b": "AD4AAAB/gAAA/8AAAf8AAAH+AAAB/wAAAf/AAAP/4AAD//AAA//4AAP//AAB//4AAf/+AAH//wAA//+AAH//wAAf//8wD///P////3////z///+e///wD//QAAf4AAAA4AAAAA=="
+   }
   }
  }
 }
