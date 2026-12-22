@@ -2444,6 +2444,22 @@
     "r": 26,
     "b": "D4AAAB/gAAA/8AAA//AAAP/4AAC//AAAD/8AAA//gAAP/8AAD//wAA//+AAH//wAB//+AAP//w4B//++Af///gH//+AB///wA///+AP///wP//++B/++Hx//HAY//gAAPPAAABBwAAA="
    }
+  },
+  "greenwingedteal": {
+   "common": "Green-winged Teal",
+   "sci": "Anas crecca",
+   "cm": 35,
+   "beak": [
+    0.012,
+    0.27,
+    "L"
+   ],
+   "len": 770,
+   "mask": {
+    "c": 32,
+    "r": 18,
+    "b": "B8AAAA/AAAAf4AAAP+AAAP/gAABH///4D////w////4////4f////n////5////+f////n////5////8P///8Af//wAAAAAA"
+   }
   }
  }
 }
